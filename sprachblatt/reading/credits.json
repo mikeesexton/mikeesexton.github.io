@@ -1,0 +1,31 @@
+{
+  "0": {
+    "file": "0.txt",
+    "edition": "Faust. Der Tragödie erster Teil (1808).",
+    "source": "https://github.com/GITenberg/Faust--Der-Trag-die-erster-Teil_2229/blob/master/2229-8.txt",
+    "rights": "Gemeinfreier Werktext.",
+    "credit": "Johann Wolfgang von Goethe. Digitale Transkription von Michael Pullen. Für die Leseansicht wurden die Zeileneinzüge vereinheitlicht."
+  },
+  "2": {
+    "file": "2.txt",
+    "edition": "Berlinische Monatsschrift, Dezember 1784. Digitale Fassung nach der Ausgabe von 1977.",
+    "source": "https://github.com/deutschestextarchiv/DiBiPhil/blob/7a28159422f6236d505d0cb7d6228ebf361b89e8/data/Kant_Beantwortung-der-Frage-Was-ist-Aufklaerung.xml",
+    "rights": "Werktext gemeinfrei. Die digitale Bearbeitung steht unter CC BY-SA 4.0.",
+    "credit": "Immanuel Kant. Werke in zwölf Bänden, Bd. 11, hg. von Wilhelm Weischedel, Frankfurt am Main 1977. Digitalisierung Editura, TextGrid und Deutsches Textarchiv der BBAW (DiBiPhil, 2023). Die TEI-Auszeichnung wurde für die Leseansicht entfernt, der Fußnotenverweis in die Form [1] überführt.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "4": {
+    "file": "4.txt",
+    "edition": "Vierte, vermehrte Auflage mit Beiträgen von Otto Rank. Franz Deuticke, Leipzig und Wien 1914.",
+    "source": "https://github.com/GITenberg/Die-Traumdeutung_40739/blob/master/40739-0.txt",
+    "rights": "Gemeinfreier Werktext.",
+    "credit": "Sigmund Freud und Otto Rank. Digitale Transkription von Jana Srna, Norbert H. Langkau und dem Online Distributed Proofreading Team. Reine Leseausgabe ohne die Liste der digitalen Satzkorrekturen."
+  },
+  "8": {
+    "file": "8.txt",
+    "edition": "Kurt Wolff Verlag, Leipzig 1917. Erstdruck 1915.",
+    "source": "https://github.com/GITenberg/Die-Verwandlung_22367/blob/master/22367-8.txt",
+    "rights": "Gemeinfreier Werktext.",
+    "credit": "Franz Kafka. Digitale Transkription von Jana Srna, Alexander Bauer und dem Online Distributed Proofreading Team. Zeilenumbrüche innerhalb der Absätze wurden entfernt."
+  }
+}

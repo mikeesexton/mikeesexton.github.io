@@ -1,0 +1,27 @@
+const paths={
+ book:'<path d="M3 5.5c3.3-.6 6.1 0 9 2 3-2 5.8-2.6 9-2v14c-3.3-.5-6.1.2-9 2-2.9-1.8-5.7-2.5-9-2zM12 7.5v14"/>',
+ award:'<circle cx="12" cy="12" r="9.5"/><path d="m12 6.7 1.6 3.2 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z"/>',
+ gear:'<path d="m10 3-.5 2-2 .9-2-.6-2 3.4 1.5 1.5v2.5L3.5 14 5.5 18l2-.7 2 .9.5 2h4l.5-2 2-.9 2 .7 2-4-1.5-1.3v-2.5L20.5 8l-2-2.7-2 .6-2-.9-.5-2z"/><circle cx="12" cy="11.7" r="3"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6.6v5.7l3.6 2"/>',
+ play:'<path d="m7.5 4.5 12 7.5-12 7.5z" fill="currentColor" stroke="none"/>',
+ level:'<path d="M4 19v-4M10 19V10M16 19V5" stroke-width="2.8"/>',
+ headphones:'<path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="12" width="4" height="8" rx="1.3"/><rect x="17" y="12" width="4" height="8" rx="1.3"/>',
+ pen:'<path d="m4 17-1 5 5-1L20 9l-4-4zm10-10 4 4M16 5l2-2q1-1 2 0l2 2q1 1 0 2l-2 2"/>',
+ bubble:'<path d="M3 5h14v10H9l-5 4v-4H3zM10 18h6l4 3v-4h2V9h-2"/><path d="M6.5 9.7h7"/>',
+ layers:'<path d="m2 8 10-5 10 5-10 5zm0 4 10 5 10-5M2 16l10 5 10-5"/>',
+ pin:'<path d="M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0z"/><circle cx="12" cy="9" r="2.3"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>',
+ collection:'<path d="M3 4h4v16H3zM10 4h4v16h-4zM16 6l4-1 3 14-4 1z"/>',
+ close:'<path d="m5 5 14 14M19 5 5 19"/>',check:'<path d="m4 12 5 5L20 6"/>',lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/>',
+ search:'<circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5-2.6-2.6"/>',volume:'<path d="M3 9h4l6-5v16l-6-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+ mic:'<rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/>',
+ bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',film:'<rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/>',
+ radio:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="m5 7 13-5M6 12h5m-5 4h4"/><circle cx="16" cy="14" r="2.8"/>',
+ eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/>',
+ open:'<path d="M13 4h7v7m0-7L10 14M9 6H4v14h14v-5"/>',repeat:'<path d="M4 10a8 8 0 1 1 .8 7M4 4v6h6"/>',
+ note:'<path d="M9 17V5l12-2v12M9 8l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/>',
+ trophy:'<path d="M7 3h10v6a5 5 0 0 1-10 0zm0 2H3v3a5 5 0 0 0 5 5m9-8h4v3a5 5 0 0 1-5 5M12 14v5m-4 2h8"/>',
+ list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>'
+};
+export function icon(name,cls=''){return '<svg class="icon '+cls+'" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'+(paths[name]||paths.book)+'</svg>'}

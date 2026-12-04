@@ -1,0 +1,1142 @@
+[
+ {
+  "title": "Faust. Der Tragödie erster Teil",
+  "creator": "Johann Wolfgang von Goethe",
+  "year": "1808",
+  "category": "Literatur",
+  "note": "In der Szene „Nacht“ zählt Faust auf, was er studiert hat. Mit jedem Fach wächst das Missverhältnis zwischen Wissen und Gewissheit.",
+  "prompt": "Lies den Anfang laut. An welchem Wort kippt Fausts Bilanz in Verzweiflung?",
+  "url": "https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_erster_Teil",
+  "linkLabel": "Text lesen",
+  "readingEdition": "Faust. Der Tragödie erster Teil (1808).",
+  "readingCredit": "Johann Wolfgang von Goethe. Digitale Transkription von Michael Pullen. Für die Leseansicht wurden die Zeileneinzüge vereinheitlicht.",
+  "readingRights": "Gemeinfreier Werktext.",
+  "readingSource": "https://github.com/GITenberg/Faust--Der-Trag-die-erster-Teil_2229/blob/master/2229-8.txt",
+  "readingLicense": null
+ },
+ {
+  "title": "An die ferne Geliebte, op. 98",
+  "creator": "Ludwig van Beethoven",
+  "year": "1816",
+  "category": "Musik",
+  "note": "Sechs Lieder gehen ineinander über. Am Ende kehrt die Musik des Anfangs mit einem veränderten Text zurück.",
+  "prompt": "Vergleiche das erste Lied mit dem Schluss des sechsten. Was bedeutet die wiederkehrende Melodie jetzt?",
+  "url": "https://imslp.org/wiki/An%20die%20ferne%20Geliebte%2C%20Op.98%20%28Beethoven%2C%20Ludwig%20van%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Beantwortung der Frage: Was ist Aufklärung?",
+  "creator": "Immanuel Kant",
+  "year": "1784",
+  "category": "Philosophie",
+  "note": "Kant führt seine Leser von einer knappen Definition zur Frage, wer in welcher Rolle öffentlich sprechen darf.",
+  "prompt": "Erkläre den Unterschied zwischen öffentlichem und privatem Vernunftgebrauch an einem eigenen Beispiel.",
+  "url": "https://de.wikisource.org/wiki/Beantwortung_der_Frage%3A_Was_ist_Aufkl%C3%A4rung%3F",
+  "linkLabel": "Text lesen",
+  "readingEdition": "Berlinische Monatsschrift, Dezember 1784. Digitale Fassung nach der Ausgabe von 1977.",
+  "readingCredit": "Immanuel Kant. Werke in zwölf Bänden, Bd. 11, hg. von Wilhelm Weischedel, Frankfurt am Main 1977. Digitalisierung Editura, TextGrid und Deutsches Textarchiv der BBAW (DiBiPhil, 2023). Die TEI-Auszeichnung wurde für die Leseansicht entfernt, der Fußnotenverweis in die Form [1] überführt.",
+  "readingRights": "Werktext gemeinfrei. Die digitale Bearbeitung steht unter CC BY-SA 4.0.",
+  "readingSource": "https://github.com/deutschestextarchiv/DiBiPhil/blob/7a28159422f6236d505d0cb7d6228ebf361b89e8/data/Kant_Beantwortung-der-Frage-Was-ist-Aufklaerung.xml",
+  "readingLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ {
+  "title": "Der Mönch am Meer",
+  "creator": "Caspar David Friedrich",
+  "year": "1808–1810",
+  "category": "Kunst",
+  "note": "Ein schmaler Strand, eine winzige Gestalt und fast nur Himmel. Schon die Wahl eines Verbs verändert, was der Mönch hier zu tun scheint.",
+  "prompt": "Beschreibe die Figur einmal mit „steht“, einmal mit „trotzt“. Welche Deutung trägt das Bild?",
+  "url": "https://www.smb.museum/museen-einrichtungen/skulpturensammlung/online-angebote/detail/hingeschaut-der-moench-am-meer-von-caspar-david-friedrich/",
+  "linkLabel": "Museumsführung ansehen"
+ },
+ {
+  "title": "Die Traumdeutung",
+  "creator": "Sigmund Freud",
+  "year": "1899, datiert 1900",
+  "category": "Psychologie",
+  "note": "Am Traum von Irmas Injektion führt Freud sein Deutungsverfahren vor. Seine Schilderung wechselt zwischen Traumerzählung und nachträglichem Kommentar.",
+  "prompt": "Finde den Übergang von einer Traumszene zu ihrer Deutung. Woran erkennst du den Wechsel sprachlich?",
+  "url": "https://www.textlog.de/freud/abhandlungen/traumdeutung",
+  "linkLabel": "Text lesen",
+  "readingEdition": "Vierte, vermehrte Auflage mit Beiträgen von Otto Rank. Franz Deuticke, Leipzig und Wien 1914.",
+  "readingCredit": "Sigmund Freud und Otto Rank. Digitale Transkription von Jana Srna, Norbert H. Langkau und dem Online Distributed Proofreading Team. Reine Leseausgabe ohne die Liste der digitalen Satzkorrekturen.",
+  "readingRights": "Gemeinfreier Werktext.",
+  "readingSource": "https://github.com/GITenberg/Die-Traumdeutung_40739/blob/master/40739-0.txt",
+  "readingLicense": null
+ },
+ {
+  "title": "Die verlorene Ehre der Katharina Blum",
+  "creator": "Volker Schlöndorff und Margarethe von Trotta",
+  "year": "1975",
+  "category": "Film",
+  "note": "Der Film nach Heinrich Böll verfolgt, wie aus einer Begegnung eine Schlagzeile wird und wie die Schlagzeile in ein Leben eingreift.",
+  "prompt": "Erzähle dieselbe Begegnung als Polizeinotiz und als Boulevardmeldung. Welche Wörter musst du austauschen?",
+  "url": "https://www.filmportal.de/film/die-verlorene-ehre-der-katharina-blum_af809b45f8334047aa1df47a0931f8fa",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Über die Erhaltung der Kraft",
+  "creator": "Hermann von Helmholtz",
+  "year": "1847",
+  "category": "Wissenschaft",
+  "note": "Der historische Ausdruck „Kraft“ führt hier an eine Schwelle der modernen Physik. Beim Lesen lohnt es sich, die Begriffe nicht vorschnell zu modernisieren.",
+  "prompt": "Suche eine Stelle über Bewegung und Arbeit. Welche Rolle spielt „Kraft“ in genau diesem Satz?",
+  "url": "https://edoc.hu-berlin.de/items/b7191669-1e14-4934-96d4-dae3182ab985",
+  "linkLabel": "Digitalisat öffnen"
+ },
+ {
+  "title": "Sein und Zeit",
+  "creator": "Martin Heidegger",
+  "year": "1927",
+  "category": "Philosophie",
+  "note": "Schon die Einleitung unterscheidet zwischen dem, wonach gefragt wird, und dem, was man befragt. Heidegger macht das Fragen selbst zum Gegenstand.",
+  "prompt": "Formuliere eine gewöhnliche Frage. Was wäre an ihr das Gefragte, das Befragte und das Erfragte?",
+  "url": "https://www.klostermann.de/epages/63574303.mobile/de_DE/%3BClassicView%3D1?ObjectPath=%2FShops%2F63574303%2FProducts%2F9783465030324",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Die Verwandlung",
+  "creator": "Franz Kafka",
+  "year": "1915",
+  "category": "Literatur",
+  "note": "Gregor Samsas erste Sorgen nach der Verwandlung gelten unter anderem dem Zug und seinem Arbeitgeber. Der nüchterne Ton hält das Ungeheure in der Schwebe.",
+  "prompt": "Lies die ersten Absätze. Welcher Satz könnte auch in einem ganz gewöhnlichen Bericht über ein Verschlafen stehen?",
+  "url": "https://de.wikisource.org/wiki/Die_Verwandlung_%28Franz_Kafka%29",
+  "linkLabel": "Text lesen",
+  "readingEdition": "Kurt Wolff Verlag, Leipzig 1917. Erstdruck 1915.",
+  "readingCredit": "Franz Kafka. Digitale Transkription von Jana Srna, Alexander Bauer und dem Online Distributed Proofreading Team. Zeilenumbrüche innerhalb der Absätze wurden entfernt.",
+  "readingRights": "Gemeinfreier Werktext.",
+  "readingSource": "https://github.com/GITenberg/Die-Verwandlung_22367/blob/master/22367-8.txt",
+  "readingLicense": null
+ },
+ {
+  "title": "Winterreise, D 911",
+  "creator": "Franz Schubert",
+  "year": "1827",
+  "category": "Musik",
+  "note": "Im Lied „Gute Nacht“ geht ein Wanderer fort. Das Klavier hat seinen Schritt schon aufgenommen, bevor er das erste Wort singt.",
+  "prompt": "Höre auf das Vorspiel. Beschreibe den Gang des Wanderers mit drei Adjektiven und überprüfe sie am Text.",
+  "url": "https://imslp.org/wiki/Winterreise%2C_D.911_%28Schubert%2C_Franz%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Mutter mit totem Sohn",
+  "creator": "Käthe Kollwitz",
+  "year": "1937–1939",
+  "category": "Kunst",
+  "note": "Die sitzende Mutter schließt ihren Sohn mit Armen und Oberkörper ein. Zwischen den Körpern bleibt kaum Raum.",
+  "prompt": "Beschreibe die Haltung zunächst nur mit Verben. Welche Gefühle lassen sich daraus begründet ableiten?",
+  "url": "https://www.kollwitz.de/sammlung/kriegszeit/seeler-37",
+  "linkLabel": "Skulptur ansehen"
+ },
+ {
+  "title": "Zur Elektrodynamik bewegter Körper",
+  "creator": "Albert Einstein",
+  "year": "1905",
+  "category": "Wissenschaft",
+  "note": "Einstein beginnt mit einem Magneten und einem Leiter. Er fragt, warum dieselbe Beobachtung zwei verschiedene Erklärungen erhält.",
+  "prompt": "Unterstreiche beim Lesen des Anfangs die Ausdrücke für Beobachtung und die für Erklärung.",
+  "url": "https://de.wikisource.org/wiki/Zur_Elektrodynamik_bewegter_K%C3%B6rper",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Der Himmel über Berlin",
+  "creator": "Wim Wenders",
+  "year": "1987",
+  "category": "Film",
+  "note": "Engel hören in Berlin die Gedanken der Menschen. Die Stadt wird so auch durch innere Stimmen erfahrbar.",
+  "prompt": "Schreibe zu einer Berliner Straßenszene einen sichtbaren Vorgang und einen dazu passenden inneren Monolog.",
+  "url": "https://wimwendersstiftung.de/film/der-himmel-ueber-berlin/",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Nathan der Weise",
+  "creator": "Gotthold Ephraim Lessing",
+  "year": "1779",
+  "category": "Literatur",
+  "note": "Saladin verlangt eine Antwort auf eine gefährliche Frage. Nathan gewinnt Zeit und erzählt die Ringparabel.",
+  "prompt": "Lies den dritten Aufzug, siebten Auftritt. An welcher Stelle wird aus einer Frage nach Wahrheit eine Aufgabe für die Zukunft?",
+  "url": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/nathan-der-weise/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Wohltemperierte Klavier I, BWV 846–869",
+  "creator": "Johann Sebastian Bach",
+  "year": "1722",
+  "category": "Musik",
+  "note": "Im ersten Band erhält jede Dur- und Molltonart ein Präludium und eine Fuge. Das erste Paar beginnt mit einem auffälligen Gegensatz der Texturen.",
+  "prompt": "Beschreibe den Anfang des C-Dur-Präludiums und den Eintritt der ersten Fugenstimmen mit unterschiedlichen Bewegungsverben.",
+  "url": "https://imslp.org/wiki/Das_wohltemperierte_Klavier_I%2C_BWV_846-869_%28Bach%2C_Johann_Sebastian%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Die Weber",
+  "creator": "Gerhart Hauptmann",
+  "year": "1892",
+  "category": "Literatur",
+  "note": "Stimmen vieler Weberfamilien tragen das Drama. Dialekt und soziale Stellung prägen, wer vor wem wie spricht.",
+  "prompt": "Suche einen Wortwechsel zwischen Webern und einem Vorgesetzten. Wer darf unterbrechen, wer muss bitten?",
+  "url": "https://projekt-gutenberg.org/authors/gerhart-hauptmann/books/de-waber-die-weber/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Cabinet des Dr. Caligari",
+  "creator": "Robert Wiene",
+  "year": "1920",
+  "category": "Film",
+  "note": "Gemalte Schatten und schiefe Gassen bestimmen die Sicht auf die Figuren. Eine Rahmenerzählung verändert den Status des Erzählten.",
+  "prompt": "Beschreibe eine Kulisse mit zwei widersprüchlichen Adjektiven. Wie greifen sie in die Wahrnehmung der Handlung ein?",
+  "url": "https://www.filmportal.de/node/6103/video/1845450",
+  "linkLabel": "Filmanfang ansehen"
+ },
+ {
+  "title": "Die fröhliche Wissenschaft",
+  "creator": "Friedrich Nietzsche",
+  "year": "1882",
+  "category": "Philosophie",
+  "note": "Die Aphorismen geben ihren Sprechern gelegentlich Namen und Rollen. Im Abschnitt „Der tolle Mensch“ trifft ein Rufer auf ein eigentümliches Publikum.",
+  "prompt": "Erzähle die Szene aus der Sicht eines Zuhörers. Welche ihrer Aussagen würdest du in indirekte Rede setzen?",
+  "url": "https://www.nietzschesource.org/texts/eKGWB/FW",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Der Blaue Reiter",
+  "creator": "Wassily Kandinsky und Franz Marc (Hrsg.)",
+  "year": "1912",
+  "category": "Kunst",
+  "note": "Der Almanach stellt Bilder, Musik und Texte aus sehr verschiedenen Zusammenhängen nebeneinander. Die Nachbarschaft ruft neue Vergleiche hervor.",
+  "prompt": "Wähle zwei benachbarte Abbildungen. Benenne eine formale Ähnlichkeit und eine Grenze des Vergleichs.",
+  "url": "https://www.moma.org/s/ge/collection_ge/object/object_objid-9401.html",
+  "linkLabel": "Almanach im Museum ansehen"
+ },
+ {
+  "title": "Versuche über Pflanzen-Hybriden",
+  "creator": "Gregor Mendel",
+  "year": "1866",
+  "category": "Wissenschaft",
+  "note": "Mendel macht die Auswahl unterscheidbarer Merkmale zur Voraussetzung für sein Experiment. Seine Beschreibungen bereiten das spätere Zählen vor.",
+  "prompt": "Lies die Beschreibung zweier Merkmale. Wie grenzt Mendel ihre Ausprägungen sprachlich voneinander ab?",
+  "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/d08_mend/mendel.htm",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Homo faber",
+  "creator": "Max Frisch",
+  "year": "1957",
+  "category": "Literatur",
+  "note": "Walter Faber erzählt in der Sprache eines technisch geschulten Beobachters. Gerade seine Berufung auf Wahrscheinlichkeit verrät viel über ihn.",
+  "prompt": "Erzähle einen Zufall einmal im Ton eines nüchternen Berichts, einmal im Ton eines Geständnisses.",
+  "url": "https://www.suhrkamp.de/buch/max-frisch-homo-faber-t-9783518459843",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Die Zauberflöte, KV 620",
+  "creator": "Wolfgang Amadeus Mozart",
+  "year": "1791",
+  "category": "Musik",
+  "note": "In dieser Oper begegnen sich volkstümliches Lied, feierlicher Chorsatz und virtuose Arie. Verschiedene Figuren bewegen sich in verschiedenen Klangwelten.",
+  "prompt": "Vergleiche Papagenos ersten Auftritt mit einer Arie der Königin der Nacht. Welche Verben beschreiben ihre Art zu singen?",
+  "url": "https://imslp.org/wiki/Die_Zauberfl%C3%B6te%2C_K.620_%28Mozart%2C_Wolfgang_Amadeus%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Der Besuch der alten Dame",
+  "creator": "Friedrich Dürrenmatt",
+  "year": "1956",
+  "category": "Literatur",
+  "note": "Claire Zachanassian verbindet ein Geldgeschenk mit einer Forderung. Die Sprache der Güllener verändert sich schneller als ihre öffentlich erklärte Haltung.",
+  "prompt": "Formuliere eine Aussage der Bürger als förmlichen Beschluss. Welche Verantwortung verschwindet dabei aus dem Satz?",
+  "url": "https://www.diogenes.ch/leser/titel/friedrich-duerrenmatt/der-besuch-der-alten-dame-9783257600575.html",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Das Leben der Anderen",
+  "creator": "Florian Henckel von Donnersmarck",
+  "year": "2006",
+  "category": "Film",
+  "note": "Das Drama folgt einer Überwachung in der DDR und macht das Zuhören selbst zur Handlung. Was gehört wird, lässt sich sehr verschieden protokollieren.",
+  "prompt": "Verwandle einen persönlichen Satz in eine bürokratische Aktennotiz. Was geht bei der Umformung verloren?",
+  "url": "https://www.filmportal.de/en/movie/das-leben-der-anderen_0b0fc2793eef25bbe04053d50b37637d",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Über den Begriff der Geschichte",
+  "creator": "Walter Benjamin",
+  "year": "1940",
+  "category": "Philosophie",
+  "note": "In der neunten These setzt Benjamin ein Bild von Paul Klee in Bewegung. Blickrichtung und Bewegungsrichtung fallen auseinander.",
+  "prompt": "Beschreibe mit zwei Nebensätzen, wohin der Engel schaut und wohin er getrieben wird.",
+  "url": "https://www.textlog.de/benjamin/abhandlungen/ueber-den-begriff-der-geschichte",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Der goldne Topf",
+  "creator": "E. T. A. Hoffmann",
+  "year": "1814",
+  "category": "Literatur",
+  "note": "Dresden lässt sich in diesem Märchen zugleich als vertraute Stadt und als Ort der Verwandlung lesen. Der Student Anselmus gerät zwischen beide Sichtweisen.",
+  "prompt": "Erzähle den Vorfall am Schwarzen Tor als Augenzeuge, der alles für gewöhnlich hält.",
+  "url": "https://projekt-gutenberg.org/authors/eta-hoffmann/books/eta-hoffmann-der-goldne-topf/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Ein deutsches Requiem, op. 45",
+  "creator": "Johannes Brahms",
+  "year": "1868–1869",
+  "category": "Musik",
+  "note": "Brahms wählt deutschsprachige Bibeltexte aus. Der erste und der letzte Satz beginnen jeweils mit einer Seligpreisung.",
+  "prompt": "Vergleiche die Adressaten der beiden Seligpreisungen. Wie verschiebt sich dadurch der Blick zwischen Anfang und Ende?",
+  "url": "https://imslp.org/wiki/Ein_deutsches_Requiem_%28Brahms%2C_Johannes%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Über eine neue Art von Strahlen",
+  "creator": "Wilhelm Conrad Röntgen",
+  "year": "1895",
+  "category": "Wissenschaft",
+  "note": "Die erste Mitteilung folgt einer Reihe von Versuchen mit unterschiedlichen Materialien. Erkenntnis entsteht hier aus gezielt veränderten Bedingungen.",
+  "prompt": "Finde einen Versuch und gib ihn als Wenn-dann-Satz wieder. Welche Einschränkung bleibt nötig?",
+  "url": "https://de.wikisource.org/wiki/Ueber_eine_neue_Art_von_Strahlen_%28Vorl%C3%A4ufige_Mittheilung%29",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Judenbuche",
+  "creator": "Annette von Droste-Hülshoff",
+  "year": "1842",
+  "category": "Literatur",
+  "note": "Die Erzählung arbeitet mit Zeugenaussagen, Gerüchten und Lücken. Was im Dorf als bekannt gilt, ist längst nicht immer beobachtet worden.",
+  "prompt": "Ordne drei Angaben aus dem Text den Formeln „jemand sah“, „jemand sagte“ und „es hieß“ zu.",
+  "url": "https://de.wikisource.org/wiki/Die_Judenbuche",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Metropolis",
+  "creator": "Fritz Lang",
+  "year": "1927",
+  "category": "Film",
+  "note": "Die Wege durch die Stadt erzählen von Arbeit und Herrschaft. Oberwelt und Maschinenräume erhalten unterschiedliche Rhythmen.",
+  "prompt": "Beschreibe zwei Bewegungen von Menschenmengen. Welche davon klingt in deiner Beschreibung freiwillig?",
+  "url": "https://www.filmportal.de/en/node/27069/video/2000087",
+  "linkLabel": "Filmanfang ansehen"
+ },
+ {
+  "title": "Kritik der reinen Vernunft",
+  "creator": "Immanuel Kant",
+  "year": "1781 / 1787",
+  "category": "Philosophie",
+  "note": "In der Einleitung unterscheidet Kant die Herkunft einer Erkenntnis von dem Anlass, bei dem sie einsetzt. Ein kleines Bindewort trägt viel Gewicht.",
+  "prompt": "Paraphrasiere den ersten Absatz der Einleitung zur zweiten Auflage. Erhalte den Unterschied zwischen „mit“ und „aus“.",
+  "url": "https://projekt-gutenberg.org/authors/immanuel-kant/books/immanuel-kant-kritik-der-reinen-vernunft-2-auflage/chapter/3/?gl_reading_mode=1",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Melencolia I",
+  "creator": "Albrecht Dürer",
+  "year": "1514",
+  "category": "Kunst",
+  "note": "Werkzeuge, Messgeräte und eine geflügelte Figur füllen diesen Kupferstich. Das bereitliegende Gerät steht in Spannung zum Stillstand der Figur.",
+  "prompt": "Wähle drei Gegenstände. Beschreibe erst ihren Gebrauch, dann ihre Wirkung an dieser Stelle des Bildes.",
+  "url": "https://www.metmuseum.org/art/collection/search/336228",
+  "linkLabel": "Kupferstich ansehen"
+ },
+ {
+  "title": "Effi Briest",
+  "creator": "Theodor Fontane",
+  "year": "1894–1895",
+  "category": "Literatur",
+  "note": "Schon das Rondell im Garten der Briests wird mit großer Genauigkeit beschrieben. Der scheinbar harmlose Raum begleitet Effis Geschichte.",
+  "prompt": "Lies die Gartenbeschreibung laut. Welche Ortsangaben würdest du für eine Skizze unbedingt benötigen?",
+  "url": "https://www.digbib.org/Theodor_Fontane_1819/Effi_Briest_.pdf#page=3",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Liederkreis, op. 39",
+  "creator": "Robert Schumann",
+  "year": "1840",
+  "category": "Musik",
+  "note": "Schumann vertont zwölf Gedichte Eichendorffs. In „Mondnacht“ eröffnet ein Vergleich den Übergang von Landschaft zu innerer Erfahrung.",
+  "prompt": "Beschreibe die Wirkung der Form „als hätte“. Wie klänge dieselbe Zeile im Indikativ?",
+  "url": "https://imslp.org/wiki/Liederkreis%2C_Op.39_%28Schumann%2C_Robert%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Zur Psychopathologie des Alltagslebens",
+  "creator": "Sigmund Freud",
+  "year": "1901",
+  "category": "Psychologie",
+  "note": "Freud beginnt mit einem vergessenen Eigennamen. Die Umwege seiner Erinnerung werden zu Material für seine Erklärung.",
+  "prompt": "Trenne in der Schilderung des vergessenen Namens drei Beobachtungen von drei nachträglichen Deutungen.",
+  "url": "https://www.textlog.de/freud/abhandlungen/psychopathologie-des-alltagslebens",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Lola rennt",
+  "creator": "Tom Tykwer",
+  "year": "1998",
+  "category": "Film",
+  "note": "Drei Durchläufe einer Rettungsaktion entwickeln sich durch kleine Abweichungen verschieden. Das macht den Konjunktiv zum passenden Werkzeug für die Nacherzählung.",
+  "prompt": "Beschreibe einen Wendepunkt mit „Wäre …, dann hätte …“. An welcher Kleinigkeit hängt die Folge?",
+  "url": "https://www.filmportal.de/film/lola-rennt_5eaa6761762f44d6bbc15718c87b9795",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Der Sandmann",
+  "creator": "E. T. A. Hoffmann",
+  "year": "1816",
+  "category": "Literatur",
+  "note": "Der Briefwechsel zu Beginn gibt demselben Schrecken zwei verschiedene Erklärungen. Schon die Wortwahl verrät, wem welche Erklärung einleuchtet.",
+  "prompt": "Vergleiche Claras Wortwahl mit Nathanaels. Schreibe ein Ereignis in beiden Tonlagen nach.",
+  "url": "https://de.wikisource.org/wiki/Der_Sandmann",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Unbehagen in der Kultur",
+  "creator": "Sigmund Freud",
+  "year": "1930",
+  "category": "Psychologie",
+  "note": "Freud beginnt mit dem Einwand eines Freundes und dessen Beschreibung eines Gefühls. Die eigene Zustimmung lässt er zunächst offen.",
+  "prompt": "Finde eine Stelle, an der Freud eine fremde Auffassung wiedergibt. Wie markiert er die Distanz?",
+  "url": "https://www.textlog.de/freud/abhandlungen/das-unbehagen-in-der-kultur",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Dreigroschenoper",
+  "creator": "Bertolt Brecht und Kurt Weill",
+  "year": "1928",
+  "category": "Musik",
+  "note": "Gesang unterbricht die Bühnenhandlung und kommentiert sie. Eine eingängige Melodie kann einer recht unwirtlichen Weltsicht eine einladende Stimme geben.",
+  "prompt": "Wähle einen Songtitel. Formuliere eine Frage, die dieser Song an die vorangehende Szene stellen könnte.",
+  "url": "https://www.kwf.org/works/die-dreigroschenoper/",
+  "linkLabel": "Werk beim Archiv entdecken"
+ },
+ {
+  "title": "Ansichten der Natur",
+  "creator": "Alexander von Humboldt",
+  "year": "1808",
+  "category": "Wissenschaft",
+  "note": "Humboldt verbindet Landschaftsbeschreibung mit naturkundlicher Erklärung. Der Blick wechselt zwischen weiter Aussicht und winzigem Detail.",
+  "prompt": "Markiere einen Wechsel des Maßstabs. Mit welchem Ausdruck lenkt Humboldt dort die Aufmerksamkeit?",
+  "url": "https://clarin.bbaw.de/de/objects/dta%3A2414/",
+  "linkLabel": "Digitale Ausgabe öffnen"
+ },
+ {
+  "title": "Die Marquise von O…",
+  "creator": "Heinrich von Kleist",
+  "year": "1808",
+  "category": "Literatur",
+  "note": "Eine Zeitungsanzeige setzt die Geschichte in Gang. Ein besonders auffälliger Gedankenstrich spart später aus, was für die Handlung entscheidend ist.",
+  "prompt": "Lies den Anfang als Nachricht. Welche entscheidende Information fehlt dem Publikum trotz der präzisen Sprache?",
+  "url": "https://projekt-gutenberg.org/authors/heinrich-von-kleist/books/kleist-die-marquise-von-o-1/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Ehe der Maria Braun",
+  "creator": "Rainer Werner Fassbinder",
+  "year": "1979",
+  "category": "Film",
+  "note": "In Maria Brauns Geschichte kreuzen sich privates Begehren und wirtschaftlicher Wiederaufbau. Radiostimmen setzen dem Sichtbaren eine zweite Zeitebene entgegen.",
+  "prompt": "Beschreibe eine Filmszene zweimal, einmal über ihre Geräusche, einmal über ihre Bilder.",
+  "url": "https://www.filmportal.de/film/die-ehe-der-maria-braun_19aa119b33664e1aae41e7fdeea89998",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Der Mensch und die Technik",
+  "creator": "Oswald Spengler",
+  "year": "1931",
+  "category": "Philosophie",
+  "note": "Spengler beschreibt Technik mit dem Wortschatz des Kampfes. Seine Bilder sind Teil des Arguments und verdienen eine genaue Prüfung.",
+  "prompt": "Ersetze in einem Satz einen Kampfbegriff durch ein neutrales Wort. Welche Annahme tritt dadurch hervor?",
+  "url": "https://projekt-gutenberg.org/authors/oswald-spengler/books/der-mensch-und-die-technik/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Blaues Pferd I",
+  "creator": "Franz Marc",
+  "year": "1911",
+  "category": "Kunst",
+  "note": "Das blaue Tier nimmt mit seinem geneigten Kopf die Rundungen der Landschaft auf. Farbe trennt Motiv und Umgebung, während die Formen sie verbinden.",
+  "prompt": "Verfasse zwei Sätze über das Bild. Im ersten beschreibst du Farbe, im zweiten nur Linien.",
+  "url": "https://artsandculture.google.com/asset/blue-horse-i-marc-franz/ZAFpPn_oQwEIwQ?hl=de",
+  "linkLabel": "Gemälde ansehen"
+ },
+ {
+  "title": "Der Schimmelreiter",
+  "creator": "Theodor Storm",
+  "year": "1888",
+  "category": "Literatur",
+  "note": "Eine Erzählung über einen Deichgrafen erreicht uns über mehrere Erzähler. Zwischen technischer Erklärung und Spuk bleibt Raum für beide Lesarten.",
+  "prompt": "Zeichne die Erzählkette in drei Sätzen nach. Wer hat die Ereignisse selbst erlebt?",
+  "url": "https://projekt-gutenberg.org/authors/theodor-storm/books/theodor-storm-der-schimmelreiter/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die schöne Müllerin, D 795",
+  "creator": "Franz Schubert",
+  "year": "1823",
+  "category": "Musik",
+  "note": "Der Bach wird zum Wegweiser und Gesprächspartner. Die Klavierbegleitung gibt ihm eine Stimme, bevor ihm der Text ausdrücklich Worte leiht.",
+  "prompt": "Vergleiche „Wohin?“ mit „Des Baches Wiegenlied“. Welche Rolle übernimmt der Bach an den beiden Stellen?",
+  "url": "https://imslp.org/wiki/Die_Sch%C3%B6ne_M%C3%BCllerin%2C_D.795_%28Schubert%2C_Franz%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Über das farbige Licht der Doppelsterne",
+  "creator": "Christian Doppler",
+  "year": "1842",
+  "category": "Wissenschaft",
+  "note": "Doppler fragt, was sich an einer wahrgenommenen Schwingung ändert, wenn sich Quelle und Beobachter relativ zueinander bewegen.",
+  "prompt": "Erkläre die Grundidee einem Bahnreisenden. Trenne dabei die ausgesandte von der wahrgenommenen Frequenz.",
+  "url": "https://de.wikisource.org/wiki/%C3%9Cber_das_farbige_Licht_der_Doppelsterne_und_einiger_anderer_Gestirne_des_Himmels",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Hannah Arendt",
+  "creator": "Margarethe von Trotta",
+  "year": "2012",
+  "category": "Film",
+  "note": "Der Spielfilm dramatisiert Arendts Arbeit am Bericht über den Eichmann-Prozess. Szenen des Denkens und Streitens werden zur Handlung.",
+  "prompt": "Formuliere einen Einwand als faire Rückfrage. Welche sprachlichen Mittel ermöglichen Widerspruch ohne Unterstellung?",
+  "url": "https://www.filmportal.de/film/hannah-arendt_90b004cbd7904f1cb661a9519b19061e",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Der zerbrochne Krug",
+  "creator": "Heinrich von Kleist",
+  "year": "1808",
+  "category": "Literatur",
+  "note": "Ein Richter führt die Untersuchung über einen Vorfall, in den er selbst verwickelt ist. Seine Fragen verraten manchmal mehr als die Antworten.",
+  "prompt": "Wähle eine Frage Adams und schreibe sie als neutrale Frage um. Was hatte die erste Formulierung bereits vorausgesetzt?",
+  "url": "https://de.wikisource.org/wiki/Der_zerbrochne_Krug",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Tractatus logico-philosophicus",
+  "creator": "Ludwig Wittgenstein",
+  "year": "1921 / 1922",
+  "category": "Philosophie",
+  "note": "Die Dezimalnummern machen die Gliederung des Gedankengangs sichtbar. Eine Folge kurzer Sätze lädt dazu ein, die Beziehungen selbst auszusprechen.",
+  "prompt": "Lies Satz 1 zusammen mit 1.1. Setze beide in einen einzigen deutschen Satz und begründe dein Bindewort.",
+  "url": "https://www.wittgensteinproject.org/w/index.php?title=Logisch-philosophische_Abhandlung",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Buddenbrooks",
+  "creator": "Thomas Mann",
+  "year": "1901",
+  "category": "Literatur",
+  "note": "Eine Familiengeschichte beginnt mit einem Kind, das den Katechismus aufsagt. Bereits im ersten Gespräch werden verschiedene Generationen hörbar.",
+  "prompt": "Achte darauf, wer die Formulierungen des Kindes ergänzt. Wie zeigt sich Autorität im Gespräch?",
+  "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/buddenbrooks/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Schöpfung, Hob. XXI:2",
+  "creator": "Joseph Haydn",
+  "year": "1798",
+  "category": "Musik",
+  "note": "Die Orchestereinleitung stellt das Chaos dar. Erst später wird das Licht zum Ereignis für Solostimme, Chor und Orchester.",
+  "prompt": "Höre den Übergang zum Licht. Versuche ihn zu beschreiben, ohne die Wörter „laut“ und „leise“ zu verwenden.",
+  "url": "https://imslp.org/wiki/Die_Sch%C3%B6pfung%2C_Hob.XXI%3A2_%28Haydn%2C_Joseph%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Angst essen Seele auf",
+  "creator": "Rainer Werner Fassbinder",
+  "year": "1974",
+  "category": "Film",
+  "note": "Im Verhältnis von Emmi und Ali werden die Blicke der Umstehenden spürbar. Schon der Titel gibt Alis Deutsch eine eigene Präsenz.",
+  "prompt": "Beschreibe eine Begegnung aus Sicht zweier Beteiligter. Welche Wörter zeigen Zugehörigkeit, welche halten Abstand?",
+  "url": "https://www.filmportal.de/film/angst-essen-seele-auf_473c7a6f625e4f92a913f1106e1c8c70",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Grundlegung zur Metaphysik der Sitten",
+  "creator": "Immanuel Kant",
+  "year": "1785",
+  "category": "Philosophie",
+  "note": "Kant prüft, wodurch der gute Wille seinen Wert erhält. Der erste Abschnitt lässt alltagssprachliche Wörter zu philosophischen Unterscheidungen werden.",
+  "prompt": "Erfinde zwei äußerlich gleiche Handlungen mit verschiedenen Beweggründen. Welche würde Kant „aus Pflicht“ nennen?",
+  "url": "https://www.e-rara.ch/zut/content/titleinfo/7876587",
+  "linkLabel": "Digitalisat öffnen"
+ },
+ {
+  "title": "Die Wahlverwandtschaften",
+  "creator": "Johann Wolfgang von Goethe",
+  "year": "1809",
+  "category": "Literatur",
+  "note": "Ein Gespräch über chemische Verbindungen liefert den Figuren eine Sprache für ihre Beziehungen. Der Vergleich kann zugleich erklären und verführen.",
+  "prompt": "Lies das Gespräch über Verwandtschaft. Wo hört die Erklärung der Stoffe auf und beginnt die Deutung der Menschen?",
+  "url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/johann-wolfgang-von-goethe-die-wahlverwandtschaften/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Feldhase",
+  "creator": "Albrecht Dürer",
+  "year": "1502",
+  "category": "Kunst",
+  "note": "Die einzelnen Haare sind sorgfältig ausgearbeitet, doch der Körper bleibt als Ganzes spürbar. Im Auge zeigt sich ein winziges helles Fensterkreuz.",
+  "prompt": "Beschreibe den Hasen zuerst aus der Entfernung und dann aus nächster Nähe. Welche Verben brauchen die beiden Beschreibungen?",
+  "url": "https://sammlungenonline.albertina.at/objects/39222/feldhase",
+  "linkLabel": "Aquarell ansehen"
+ },
+ {
+  "title": "Das Kapital. Band I",
+  "creator": "Karl Marx",
+  "year": "1867",
+  "category": "Philosophie",
+  "note": "Das erste Kapitel nimmt die Ware zum Ausgangspunkt. An unscheinbaren Dingen entwickelt Marx den Unterschied zwischen Gebrauchswert und Wert.",
+  "prompt": "Erkläre beide Begriffe anhand eines Mantels. Welche Frage stellst du jeweils an denselben Gegenstand?",
+  "url": "https://marx-wirklich-studieren.net/wp-content/uploads/2012/11/mew_band23.pdf#page=51",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Mondnacht",
+  "creator": "Joseph von Eichendorff",
+  "year": "1837",
+  "category": "Literatur",
+  "note": "Himmel und Erde begegnen einander in einem Satz im Konjunktiv. Erst in der letzten Strophe tritt die Seele ausdrücklich hervor.",
+  "prompt": "Welche grammatische Form verbindet die erste und die letzte Strophe? Beschreibe ihre Wirkung.",
+  "url": "https://de.wikisource.org/wiki/Mondnacht",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Der Freischütz, op. 77",
+  "creator": "Carl Maria von Weber",
+  "year": "1821",
+  "category": "Musik",
+  "note": "In der Wolfsschlucht kreuzen sich Beschwörung, Geräusch und orchestrale Farbe. Jeder gegossenen Kugel kommt eine dramatische Funktion zu.",
+  "prompt": "Verfolge eine Kugel in der Szene. Welche Wörter bezeichnen einen hörbaren Vorgang, welche eine sichtbare Erscheinung?",
+  "url": "https://imslp.org/wiki/Der_Freisch%C3%BCtz%2C_Op.77_%28Weber%2C_Carl_Maria_von%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Abschied von gestern",
+  "creator": "Alexander Kluge",
+  "year": "1966",
+  "category": "Film",
+  "note": "Anita G.s Geschichte setzt sich aus Gesprächen, Zwischentiteln und Beobachtungen zusammen. Die Brüche zwingen zum Wechsel der Perspektive.",
+  "prompt": "Formuliere zu einer Szene erst eine amtliche Überschrift und dann eine aus Anitas Sicht.",
+  "url": "https://www.filmportal.de/film/abschied-von-gestern_de74cb259aea45a2adb3e8eb5fe2e4f0",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Die Entstehung der Kontinente und Ozeane",
+  "creator": "Alfred Wegener",
+  "year": "1915",
+  "category": "Wissenschaft",
+  "note": "Wegener führt Beobachtungen aus verschiedenen Disziplinen zusammen. Die Ähnlichkeit zweier Küsten ist in diesem Gefüge erst der Anfang.",
+  "prompt": "Formuliere getrennt eine Beobachtung und die Folgerung, die Wegener daraus zieht. Welches Bindewort verbindet sie?",
+  "url": "https://de.wikisource.org/wiki/Die_Entstehung_der_Kontinente_und_Ozeane",
+  "linkLabel": "Digitale Ausgabe öffnen"
+ },
+ {
+  "title": "Fräulein Else",
+  "creator": "Arthur Schnitzler",
+  "year": "1924",
+  "category": "Literatur",
+  "note": "Elses innerer Monolog wechselt rasch zwischen Beobachtung, Vermutung und Selbstansprache. Die Außenwelt erscheint durch diese bewegliche Stimme.",
+  "prompt": "Finde einen Wechsel der Anrede. Wem gilt der Satz im jeweiligen Augenblick?",
+  "url": "https://de.wikisource.org/wiki/Fr%C3%A4ulein_Else",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Pierrot lunaire, op. 21",
+  "creator": "Arnold Schönberg",
+  "year": "1912",
+  "category": "Musik",
+  "note": "Die Sprechstimme bewegt sich zwischen Sprechen und Singen. Das Instrumentalensemble verändert von Stück zu Stück seine Besetzung.",
+  "prompt": "Höre eine Strophe. Beschreibe getrennt, was die Stimme mit Tonhöhe und mit Rhythmus tut.",
+  "url": "https://imslp.org/wiki/Pierrot_lunaire%2C_Op.21_%28Schoenberg%2C_Arnold%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Die Welt als Wille und Vorstellung",
+  "creator": "Arthur Schopenhauer",
+  "year": "1818, datiert 1819",
+  "category": "Philosophie",
+  "note": "Der erste Satz legt die Perspektive des erkennenden Subjekts offen. Von dort aus entwickelt Schopenhauer seinen Begriff der Vorstellung.",
+  "prompt": "Paraphrasiere den Anfang. Was ändert sich, wenn du „Vorstellung“ mit „Einbildung“ wiedergibst?",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/schopenhauer/content/titleinfo/7806836",
+  "linkLabel": "Digitale Ausgabe öffnen"
+ },
+ {
+  "title": "Der geteilte Himmel",
+  "creator": "Konrad Wolf",
+  "year": "1964",
+  "category": "Film",
+  "note": "Die Verfilmung von Christa Wolfs Erzählung verknüpft Ritas persönliche Erinnerung mit der Teilung Deutschlands. Rückblenden machen Zeitbezüge entscheidend.",
+  "prompt": "Erzähle einen Rückblick mit „damals“, „inzwischen“ und „zuvor“. Was ordnet jedes dieser Wörter?",
+  "url": "https://www.filmportal.de/film/der-geteilte-himmel_fa9cbe55f20249ca92e206213da6c55b",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Das Fräulein von Scuderi",
+  "creator": "E. T. A. Hoffmann",
+  "year": "1819",
+  "category": "Literatur",
+  "note": "Schmuckstücke verbinden Kunstfertigkeit, Besitz und Verbrechen. Die Ermittlungen hängen davon ab, wem welche Erzählung glaubwürdig erscheint.",
+  "prompt": "Stelle eine Vermutung als Indizienkette dar. Markiere mit Modalverben, wo du nur schließt.",
+  "url": "https://projekt-gutenberg.org/authors/eta-hoffmann/books/e-t-a-hoffmann-das-fraeulein-von-scuderi/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit",
+  "creator": "Walter Benjamin",
+  "year": "1930er Jahre",
+  "category": "Philosophie",
+  "note": "Benjamin fragt, wie Reproduktion verändert, was ein Publikum von einem Kunstwerk erfährt. Begriffe wie „Hier und Jetzt“ bekommen besonderes Gewicht.",
+  "prompt": "Vergleiche die Erfahrung einer Postkarte mit der des abgebildeten Ortes. Was genau verändert sich?",
+  "url": "https://www.textlog.de/benjamin/abhandlungen/kunstwerk-zeitalter-reproduzierbarkeit/kunstwerk-reproduzierbarkeit",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Hebriden, op. 26",
+  "creator": "Felix Mendelssohn Bartholdy",
+  "year": "1830–1832",
+  "category": "Musik",
+  "note": "Die Konzertouvertüre trägt den Namen einer Inselgruppe. Ein wiederkehrendes Motiv lässt sich hören, ohne eine bestimmte Landschaft vorauszusetzen.",
+  "prompt": "Beschreibe die ersten Takte einmal als Wellenbewegung und einmal ohne jedes Naturbild. Welche Einzelheiten bleiben in beiden Beschreibungen?",
+  "url": "https://imslp.org/wiki/Die_Hebriden%2C_Op.26_%28Mendelssohn%2C_Felix%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Die Blechtrommel",
+  "creator": "Volker Schlöndorff",
+  "year": "1979",
+  "category": "Film",
+  "note": "Die Verfilmung von Günter Grass’ Roman erzählt Zeitgeschichte aus Oskars ungewöhnlicher Perspektive. Seine Körpergröße verändert den Blick auf Erwachsene.",
+  "prompt": "Beschreibe einen Raum aus der Augenhöhe eines kleinen Kindes. Welche Einzelheiten rücken nach vorn?",
+  "url": "https://www.filmportal.de/film/die-blechtrommel_5493063caa1347c3a4d4d95d3cc398bb",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Woyzeck",
+  "creator": "Georg Büchner",
+  "year": "1836–1837, Fragment",
+  "category": "Literatur",
+  "note": "Die überlieferten Szenen des Fragments sind nicht endgültig angeordnet. Woyzeck wird vom Hauptmann und vom Doktor auf sehr verschiedene Weise angesprochen.",
+  "prompt": "Vergleiche je einen Befehl des Hauptmanns und des Doktors. Welche Art von Autorität beansprucht jeder?",
+  "url": "https://projekt-gutenberg.org/authors/georg-buechner/books/buechners-woyzeck/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Über die allmähliche Verfertigung der Gedanken beim Reden",
+  "creator": "Heinrich von Kleist",
+  "year": "1805–1806, gedruckt 1878",
+  "category": "Philosophie",
+  "note": "Kleist empfiehlt, ein noch ungelöstes Problem jemandem zu erzählen. Die Gegenwart eines Zuhörers wird zum Teil des Denkens.",
+  "prompt": "Erkläre eine schwierige Idee laut. An welcher Stelle hat sich dein Gedanke erst während des Sprechens präzisiert?",
+  "url": "https://de.wikisource.org/wiki/Ueber_die_allm%C3%A4hliche_Verfertigung_der_Gedanken_beim_Reden",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Frauenliebe und Leben, op. 42",
+  "creator": "Robert Schumann",
+  "year": "1840",
+  "category": "Musik",
+  "note": "Der Zyklus vertont acht Gedichte aus der Perspektive einer Frau. Nach dem letzten gesungenen Wort erinnert das Klavier an den Beginn.",
+  "prompt": "Beschreibe die Wirkung des Nachspiels einmal als Erinnerung und einmal als Widerspruch.",
+  "url": "https://imslp.org/wiki/Frauenliebe_und_-leben%2C_Op.42_%28Schumann%2C_Robert%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "M",
+  "creator": "Fritz Lang",
+  "year": "1931",
+  "category": "Film",
+  "note": "Ein gepfiffenes Motiv macht eine Figur hörbar, bevor sie zu sehen ist. Die Tonspur gibt dem Publikum zeitweise mehr Wissen als den Figuren.",
+  "prompt": "Beschreibe eine Szene zuerst nur anhand dessen, was man hört. Welchen Schluss kannst du bereits ziehen?",
+  "url": "https://www.bpb.de/lernen/filmbildung/filmkanon/156992/m-eine-stadt-sucht-einen-moerder/",
+  "linkLabel": "Filmkommentar lesen"
+ },
+ {
+  "title": "Bahnwärter Thiel",
+  "creator": "Gerhart Hauptmann",
+  "year": "1888",
+  "category": "Literatur",
+  "note": "Arbeitsrhythmus und Familienleben des Bahnwärters geraten aneinander. Der Eisenbahndamm ist zugleich Arbeitsplatz, Grenze und Gefahrenraum.",
+  "prompt": "Sammle Verben für die Bahn. Wann wirkt sie wie eine Maschine, wann wie ein eigenständig handelndes Wesen?",
+  "url": "https://projekt-gutenberg.org/authors/gerhart-hauptmann/books/bahnwaerter-thiel/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Selbstbildnis im Pelzrock",
+  "creator": "Albrecht Dürer",
+  "year": "1500",
+  "category": "Kunst",
+  "note": "Dürer zeigt sich frontal und mit großer formaler Strenge. Inschrift, Blick und Hand setzen unterschiedliche Akzente.",
+  "prompt": "Beschreibe das Bild zuerst von den Augen aus, dann von der Hand aus. Wie verändert sich die Ordnung deiner Beschreibung?",
+  "url": "https://www.sammlung.pinakothek.de/de/artwork/Qlx2QpQ4Xq",
+  "linkLabel": "Gemälde ansehen"
+ },
+ {
+  "title": "Die protestantische Ethik und der Geist des Kapitalismus",
+  "creator": "Max Weber",
+  "year": "1904–1905",
+  "category": "Wissenschaft",
+  "note": "Weber untersucht, welche Bedeutung religiöse Vorstellungen für eine bestimmte Lebensführung erhielten. Wörter wie „Beruf“ verbinden mehrere Bedeutungsfelder.",
+  "prompt": "Erkläre den Unterschied zwischen Beruf und Berufung. Welche Deutung erlauben die beiden Wörter im Zusammenhang des Textes?",
+  "url": "https://www.mohrsiebeck.com/buch/die-protestantische-ethik-und-der-geist-des-kapitalismus-9783161689482/",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Der Untertan",
+  "creator": "Heinrich Mann",
+  "year": "1918",
+  "category": "Literatur",
+  "note": "Diederich Heßlings Sprache verändert sich mit der Stellung seines Gegenübers. Unterwürfigkeit und Machtausübung erscheinen eng verwandt.",
+  "prompt": "Formuliere dasselbe Anliegen einmal an einen Vorgesetzten und einmal an einen Untergebenen in Heßlings Ton.",
+  "url": "https://projekt-gutenberg.org/authors/heinrich-mann/books/der-untertan/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Deutschland im Herbst",
+  "creator": "u. a. Rainer Werner Fassbinder, Alexander Kluge und Volker Schlöndorff",
+  "year": "1978",
+  "category": "Film",
+  "note": "Der Gemeinschaftsfilm reagiert mit sehr unterschiedlichen Formen auf den Deutschen Herbst 1977. Private Gespräche stehen neben öffentlichen Bildern.",
+  "prompt": "Wähle zwei Episoden. Vergleiche, wer darin Fragen stellen darf und wer sie beantworten soll.",
+  "url": "https://www.filmportal.de/film/deutschland-im-herbst_eff4418e07b442349ac9ceacc84face8",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Dichterliebe, op. 48",
+  "creator": "Robert Schumann",
+  "year": "1840",
+  "category": "Musik",
+  "note": "Schumann vertont Gedichte Heinrich Heines. Mehrfach setzt das Klavier nach dem Ende der Stimme noch eigene Akzente.",
+  "prompt": "Höre das Ende des ersten Liedes. Welches Satzzeichen würdest du der letzten Harmonie geben?",
+  "url": "https://imslp.org/wiki/Dichterliebe",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Der Stechlin",
+  "creator": "Theodor Fontane",
+  "year": "1898",
+  "category": "Literatur",
+  "note": "Gespräche über kleine Begebenheiten öffnen den Blick auf große politische Veränderungen. Dubslavs Einwände verraten sich oft erst im Ton.",
+  "prompt": "Suche einen höflich formulierten Widerspruch. Wie würde er ohne Abschwächungen klingen?",
+  "url": "https://de.wikisource.org/wiki/Der_Stechlin",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Der Wanderer über dem Nebelmeer",
+  "creator": "Caspar David Friedrich",
+  "year": "um 1817",
+  "category": "Kunst",
+  "note": "Die Rückenfigur sieht etwas, das dem Betrachter teilweise verborgen bleibt. Nähe zur Figur bedeutet noch keine Gewissheit über ihren Blick.",
+  "prompt": "Schreibe einen Satz über das Sichtbare und einen über das Vermutete. Welche Modalform passt zum zweiten?",
+  "url": "https://shk-museum.de/kunstwerk/wanderer-ueber-dem-nebelmeer/",
+  "linkLabel": "Gemälde ansehen"
+ },
+ {
+  "title": "Die Physiker",
+  "creator": "Friedrich Dürrenmatt",
+  "year": "1962",
+  "category": "Literatur",
+  "note": "Eine psychiatrische Klinik wird zum Schauplatz eines Gedankenexperiments über Wissen und Verantwortung. Die Rollen der Figuren erweisen sich als beweglich.",
+  "prompt": "Formuliere einen ethischen Konflikt des Stücks als Frage mit „dürfen“ und dann mit „müssen“.",
+  "url": "https://www.diogenes.ch/leser/titel/friedrich-duerrenmatt/die-physiker-9783257230475.html",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Die Kunst der Fuge, BWV 1080",
+  "creator": "Johann Sebastian Bach",
+  "year": "um 1740–1750",
+  "category": "Musik",
+  "note": "Ein Thema erscheint in einer Folge von Fugen und Kanons in immer neuen Gestalten. Im Spiegel oder in der Umkehrung bleibt es zugleich verwandt und fremd.",
+  "prompt": "Höre zwei Themeneinsätze. Beschreibe, was du als wiederkehrend erkennst, auch wenn die Richtung wechselt.",
+  "url": "https://imslp.org/wiki/Die_Kunst_der_Fugue%2C_BWV_1080_%28Bach%2C_Johann_Sebastian%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Der blaue Engel",
+  "creator": "Josef von Sternberg",
+  "year": "1930",
+  "category": "Film",
+  "note": "Ein Gymnasialprofessor verliert im Milieu eines Varietés seine vertraute gesellschaftliche Rolle. Stimme, Kleidung und Publikum verändern ihre Bedeutung.",
+  "prompt": "Beschreibe den Professor vor zwei verschiedenen Publika. Wer bestimmt jeweils, wie seine Worte ankommen?",
+  "url": "https://www.filmportal.de/film/der-blaue-engel_2a14f3b84dac4a268d8ce385d0524686",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Die Räuber",
+  "creator": "Friedrich Schiller",
+  "year": "1781",
+  "category": "Literatur",
+  "note": "Briefe und manipulierte Nachrichten treiben den Konflikt der Brüder Moor an. Entscheidend ist häufig der Abstand zwischen Nachricht und Kenntnis.",
+  "prompt": "Gib eine Behauptung Franz Moors im Konjunktiv I wieder. Was gewinnt der Bericht durch diese Distanz?",
+  "url": "https://projekt-gutenberg.org/authors/friedrich-schiller/books/die-raeuber/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Das Unheimliche",
+  "creator": "Sigmund Freud",
+  "year": "1919",
+  "category": "Psychologie",
+  "note": "Freud verfolgt Bedeutungen von „heimlich“, die Geborgenheit und Verbergen miteinander verbinden. Eine literarische Lektüre schließt sich an.",
+  "prompt": "Bilde zwei Sätze mit „heimlich“, die unterschiedliche Bedeutungen zeigen. Wo beginnt der Übergang zum Unheimlichen?",
+  "url": "https://uncanny.la.utexas.edu/wp-content/uploads/2016/04/freud-uncanny_001.pdf#page=2",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Goldberg-Variationen, BWV 988",
+  "creator": "Johann Sebastian Bach",
+  "year": "1741",
+  "category": "Musik",
+  "note": "Zwischen der Aria und ihrer Wiederkehr liegen dreißig Variationen. Den Zusammenhang stiftet vor allem das harmonische Gerüst.",
+  "prompt": "Höre die Aria und die erste Variation. Was bleibt als Fundament erkennbar, wenn sich die Oberfläche verändert?",
+  "url": "https://imslp.org/wiki/Clavier-%C3%9Cbung_IV_%28Bach%2C_Johann_Sebastian%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Emil und die Detektive",
+  "creator": "Erich Kästner",
+  "year": "1929",
+  "category": "Literatur",
+  "note": "Eine Gruppe Berliner Kinder macht aus einzelnen Beobachtungen eine gemeinsame Ermittlung. Dialoge organisieren, wer was weiß und wer was tun soll.",
+  "prompt": "Wähle eine Absprache. Formuliere daraus ein knappes Protokoll mit Aufgaben und Zuständigkeiten.",
+  "url": "https://books.google.com/books/about/Emil_und_die_Detektive.html?id=kfMn0AEACAAJ",
+  "linkLabel": "Buchnachweis ansehen"
+ },
+ {
+  "title": "Berlin – Die Sinfonie der Großstadt",
+  "creator": "Walther Ruttmann",
+  "year": "1927",
+  "category": "Film",
+  "note": "Der Film ordnet Bilder eines Berliner Tages durch Montage. Arbeitsabläufe, Menschen und Verkehr liefern wiederkehrende Bewegungsmuster.",
+  "prompt": "Beschreibe einen Schnitt mit einem Vergleich. Welche Bewegung verbindet die beiden Einstellungen?",
+  "url": "https://www.filmportal.de/film/berlin-die-sinfonie-der-grossstadt_f27ae4b393a74d05aeb5d4cef1225e94",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Über das Geistige in der Kunst",
+  "creator": "Wassily Kandinsky",
+  "year": "1911/1912",
+  "category": "Kunst",
+  "note": "Kandinsky beschreibt Farben mit Begriffen aus Klang, Bewegung und Empfindung. Seine Vergleiche lassen verschiedene Sinne ineinandergreifen.",
+  "prompt": "Suche eine Farbbeschreibung. Welche Teile sind beobachtbar, welche setzen eine persönliche Empfindung voraus?",
+  "url": "https://www.gutenberg.org/files/46203/46203-h/46203-h.htm",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Tonio Kröger",
+  "creator": "Thomas Mann",
+  "year": "1903",
+  "category": "Literatur",
+  "note": "Tonio sieht sich zwischen bürgerlicher Zugehörigkeit und Künstlertum. Die Namen, mit denen er andere anspricht, transportieren Nähe und Distanz.",
+  "prompt": "Suche eine Stelle, an der Tonio andere Menschen einordnet. Wo beschreibt er dabei ungewollt sich selbst?",
+  "url": "https://projekt-gutenberg.org/authors/thomas-mann/books/tonio-kroeger/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Von der Freiheit eines Christenmenschen",
+  "creator": "Martin Luther",
+  "year": "1520",
+  "category": "Philosophie",
+  "note": "Zwei gegenläufige Sätze über Freiheit und Dienst eröffnen die Schrift. Das scheinbare Paradox verlangt eine genaue Bestimmung der Begriffe.",
+  "prompt": "Paraphrasiere die beiden Eingangsthesen. Für welche Beziehung gilt jeweils die behauptete Freiheit oder Bindung?",
+  "url": "https://www.unifr.ch/iso/de/assets/public/files/Lehre/Referenztexte/Westkirche/Luther_Freiheit.pdf#page=1",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Good Bye, Lenin!",
+  "creator": "Wolfgang Becker",
+  "year": "2003",
+  "category": "Film",
+  "note": "Alex stellt für seine Mutter Teile des DDR-Alltags nach. Die erfundenen Fernsehnachrichten machen den Ton amtlicher Gewissheit nachahmbar.",
+  "prompt": "Berichte eine alltägliche Panne im Stil einer feierlichen Nachrichtensendung. Was erzeugt die Wirkung?",
+  "url": "https://www.filmportal.de/film/good-bye-lenin_6ef603c12388422d8bb82ad21c93ef2e",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Lieder ohne Worte, op. 19b",
+  "creator": "Felix Mendelssohn Bartholdy",
+  "year": "1830–1832",
+  "category": "Musik",
+  "note": "Die Klavierstücke lassen an eine Singstimme denken, ohne einen Text festzulegen. Melodische Phrasen gewinnen dadurch die Aufmerksamkeit gesprochener Sätze.",
+  "prompt": "Wähle ein Stück. Setze in seine Melodie beim Hören imaginäre Kommata und begründe eine deiner Entscheidungen.",
+  "url": "https://imslp.org/wiki/Lieder_ohne_Worte%2C_Op.19b_%28Mendelssohn%2C_Felix%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Der Prozess",
+  "creator": "Franz Kafka",
+  "year": "1925",
+  "category": "Literatur",
+  "note": "Schon der erste Satz enthält eine Vermutung über Josef K.s Verhaftung. Das Verfahren bleibt greifbar in seinen Folgen und unklar in seiner Begründung.",
+  "prompt": "Markiere im Eröffnungssatz Behauptung und Vermutung. Welche Aufgabe hat das Modalverb?",
+  "url": "https://www.textlog.de/kafka/roman/der-prozess/verhaftung",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Anna Amalia, Herzogin von Sachsen-Weimar-Eisenach",
+  "creator": "Angelika Kauffmann",
+  "year": "1788–1789",
+  "category": "Kunst",
+  "note": "Das Porträt der Herzogin entstand während ihrer Italienreise. Kleidung und Gegenstände wirken an der Darstellung einer gebildeten Reisenden mit.",
+  "prompt": "Wähle ein sichtbares Detail. Trenne in deiner Beschreibung seine Form von seiner möglichen Bedeutung.",
+  "url": "https://www.klassik-stiftung.de/service/presse/pressemitteilung/die-herzogin-kehrt-zurueck-anna-amalias-portraet-von-angelika-kauffmann-ist-wieder-im-roemischen-haus-zu-sehen/",
+  "linkLabel": "Porträt im Museum entdecken"
+ },
+ {
+  "title": "Das doppelte Lottchen",
+  "creator": "Erich Kästner",
+  "year": "1949",
+  "category": "Literatur",
+  "note": "Zwei Mädchen entdecken im Ferienheim ihre Verwandtschaft und tauschen später die Rollen. Gewohnte Anredeformen werden dabei zu einer praktischen Herausforderung.",
+  "prompt": "Erfinde eine Frage, deren Antwort eine der Schwestern verraten könnte. Wo steckt das vorausgesetzte Wissen?",
+  "url": "https://katalog.slub-dresden.de/id/0-1617368539",
+  "linkLabel": "Bibliothekseintrag ansehen"
+ },
+ {
+  "title": "Die Büchse der Pandora",
+  "creator": "Georg Wilhelm Pabst",
+  "year": "1929",
+  "category": "Film",
+  "note": "Die Stummfilmverfilmung zweier Wedekind-Dramen lebt vom Wechsel zwischen öffentlicher Inszenierung und privater Geste.",
+  "prompt": "Beschreibe einen Blick als Beobachtung. Ergänze in einem zweiten Satz zwei mögliche, einander widersprechende Deutungen.",
+  "url": "https://www.deutsche-kinemathek.de/de/kinemathek/publikationen/die-buechse-der-pandora",
+  "linkLabel": "Film im Archiv entdecken"
+ },
+ {
+  "title": "Die Geburt der Tragödie",
+  "creator": "Friedrich Nietzsche",
+  "year": "1872",
+  "category": "Philosophie",
+  "note": "„Apollinisch“ und „dionysisch“ dienen als Begriffe für unterschiedliche künstlerische Kräfte. Der Text entfaltet sie anhand von Bildern und Gegensätzen.",
+  "prompt": "Erkläre den Gegensatz anhand einer Aufführung und benenne eine Stelle, an der beide Kräfte zusammenwirken könnten.",
+  "url": "https://www.nietzschesource.org/eKGWB/GT-5",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Lenz",
+  "creator": "Georg Büchner",
+  "year": "1839",
+  "category": "Literatur",
+  "note": "Die Erzählung setzt unvermittelt mit einer Wanderung durchs Gebirge ein. Die Landschaft erhält ihre Gestalt durch die wechselnde Wahrnehmung des Wanderers.",
+  "prompt": "Lies den Anfang und suche einen Übergang von äußerer Beschreibung zu innerer Empfindung. Woran erkennst du ihn?",
+  "url": "https://de.wikisource.org/wiki/Lenz_%28Georg_B%C3%BCchner%29",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Mörder sind unter uns",
+  "creator": "Wolfgang Staudte",
+  "year": "1946",
+  "category": "Film",
+  "note": "Der frühe Nachkriegsfilm erzählt in den Ruinen Berlins von Erinnerung, Verantwortung und einem unbehelligten Täter.",
+  "prompt": "Beschreibe den Unterschied zwischen einer persönlichen Anklage und einer gerichtlichen Beschuldigung an einer Szene.",
+  "url": "https://www.defa-stiftung.de/stiftung/aktuelles/film-des-monats/die-moerder-sind-unter-uns/",
+  "linkLabel": "Film entdecken"
+ },
+ {
+  "title": "Die Forelle, D 550",
+  "creator": "Franz Schubert",
+  "year": "1817",
+  "category": "Musik",
+  "note": "Klavierbewegung und Singstimme schildern zunächst einen klaren Bach. Die Handlung ändert sich, als ein Angler in diese Ordnung eingreift.",
+  "prompt": "Höre auf die Stelle, an der das Wasser getrübt wird. Wie verändert sich der Tonfall der Erzählung?",
+  "url": "https://imslp.org/wiki/Die_Forelle%2C_D.550_%28Schubert%2C_Franz%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Der arme Spielmann",
+  "creator": "Franz Grillparzer",
+  "year": "1848",
+  "category": "Literatur",
+  "note": "Ein Erzähler hört einem Straßenmusiker zu und lässt sich dessen Lebensgeschichte erzählen. Urteil und Selbstbild fallen dabei auseinander.",
+  "prompt": "Vergleiche eine Aussage des Spielmanns über seine Musik mit einer Beobachtung des Erzählers.",
+  "url": "https://projekt-gutenberg.org/authors/franz-grillparzer/books/franz-grillparzer-der-arme-spielmann/",
+  "linkLabel": "Text lesen"
+ },
+ {
+  "title": "Die Ästhetik des Widerstands",
+  "creator": "Peter Weiss",
+  "year": "1975–1981",
+  "category": "Literatur",
+  "note": "Am Beginn steht die gemeinsame Betrachtung des Pergamonaltars. Die Figuren lesen Körper und Lücken des Frieses als Zeugnisse politischer Geschichte.",
+  "prompt": "Beschreibe ein Bilddetail unter zwei Gesichtspunkten. Welche Frage stellt ein Kunsthistoriker, welche ein politischer Aktivist?",
+  "url": "https://www.suhrkamp.de/buch/peter-weiss-die-aesthetik-des-widerstands-t-9783518425510",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Metamorphosis insectorum Surinamensium",
+  "creator": "Maria Sibylla Merian",
+  "year": "1705",
+  "category": "Wissenschaft",
+  "note": "Auf vielen Tafeln erscheinen Insekten in mehreren Entwicklungsstadien zusammen mit einer Pflanze. Die Bildfläche versammelt Vorgänge, die zeitlich auseinanderliegen.",
+  "prompt": "Wähle eine Tafel und verwandle das Nebeneinander in einen deutschen Bericht mit „zunächst“, „danach“ und „schließlich“.",
+  "url": "https://www.uu.nl/bijzondere-collecties/de-schatkamer/oude-en-bijzondere-drukken/metamorphosis-van-merian",
+  "linkLabel": "Digitales Buch entdecken"
+ },
+ {
+  "title": "Das Jahr",
+  "creator": "Fanny Hensel",
+  "year": "1841",
+  "category": "Musik",
+  "note": "Der Klavierzyklus gibt den Monaten eigene Stücke. Das Nachspiel lässt das Ende des Dezembers über die Kalendergrenze hinausweisen.",
+  "prompt": "Wähle den Monat deines Geburtstags. Welcher Ausdruck für Bewegung passt am besten zum Stück?",
+  "url": "https://imslp.org/wiki/Das%20Jahr%2C%20H.385%20%28Hensel%2C%20Fanny%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Das siebte Kreuz",
+  "creator": "Anna Seghers",
+  "year": "1942",
+  "category": "Literatur",
+  "note": "Sieben Männer fliehen aus einem Konzentrationslager. Die Geschichte verfolgt, wie viele andere Menschen durch ihr Handeln oder Schweigen am Schicksal der Flüchtenden beteiligt sind.",
+  "prompt": "Beschreibe eine Entscheidung einer Nebenfigur. Welcher Unterschied liegt hier zwischen „helfen“ und „gewähren lassen“?",
+  "url": "https://www.aufbau-verlage.de/aufbau/das-siebte-kreuz/978-3-351-03603-4",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Bildnis der Journalistin Sylvia von Harden",
+  "creator": "Otto Dix",
+  "year": "1926",
+  "category": "Kunst",
+  "note": "Die Journalistin sitzt allein am Cafétisch. Monokel, Zigarette und Kleid werden im Porträt zu auffälligen Formen und zugleich zu Zeichen einer öffentlichen Rolle.",
+  "prompt": "Beschreibe einen Gegenstand zuerst geometrisch und dann als möglichen Hinweis auf eine gesellschaftliche Rolle.",
+  "url": "https://collection.centrepompidou.fr/artwork/150000000007557",
+  "linkLabel": "Gemälde ansehen"
+ },
+ {
+  "title": "Der gute Mensch von Sezuan",
+  "creator": "Bertolt Brecht",
+  "year": "1943, Uraufführung",
+  "category": "Literatur",
+  "note": "Shen Te greift zu einer zweiten sozialen Identität, um ihren Laden zu schützen. Mit der Rolle verändern sich auch Tonfall und Ansprüche.",
+  "prompt": "Formuliere dieselbe Bitte aus der Rolle Shen Tes und aus der ihres Vetters Shui Ta.",
+  "url": "https://www.suhrkamp.de/buch/der-gute-mensch-von-sezuan-t-9783518100738",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Erlkönig, D 328",
+  "creator": "Franz Schubert",
+  "year": "1815",
+  "category": "Musik",
+  "note": "Eine Singstimme übernimmt Erzählung, Vater, Kind und Erlkönig. Die Klavierbegleitung hält den Ritt trotz der vielen Stimmen in Bewegung.",
+  "prompt": "Höre auf die Übergänge zwischen zwei Rollen. Woran erkennst du die neue Figur noch vor dem Inhalt der Worte?",
+  "url": "https://imslp.org/wiki/Erlk%C3%B6nig_%28Schubert%2C_Franz%29",
+  "linkLabel": "Noten öffnen"
+ },
+ {
+  "title": "Nachdenken über Christa T.",
+  "creator": "Christa Wolf",
+  "year": "1968",
+  "category": "Literatur",
+  "note": "Eine Erzählerin rekonstruiert das Leben ihrer verstorbenen Freundin aus Erinnerungen und Aufzeichnungen. Das Erzählen macht die Grenzen seines Wissens hörbar.",
+  "prompt": "Markiere eine Stelle des Zögerns. Wie würdest du sie umformulieren, wenn die Erzählerin Gewissheit vortäuschen wollte?",
+  "url": "https://www.suhrkamp.de/buch/christa-wolf-nachdenken-ueber-christa-t-t-9783518459133",
+  "linkLabel": "Verlagsausgabe ansehen"
+ },
+ {
+  "title": "Selbstbildnis am 6. Hochzeitstag",
+  "creator": "Paula Modersohn-Becker",
+  "year": "1906",
+  "category": "Kunst",
+  "note": "Im Selbstbildnis zum sechsten Hochzeitstag umfassen die Hände einen gerundeten Bauch. Datum, Bildinschrift und dargestellter Körper werfen verschiedene Fragen an das Selbstporträt auf.",
+  "prompt": "Welche Aussagen lassen sich allein am Bild überprüfen? Trenne sie von den Aussagen, für die du biografisches Wissen brauchst.",
+  "url": "https://www.pmb-stiftung.de/Bildarchiv_data/WV_628.html",
+  "linkLabel": "Gemälde ansehen"
+ }
+]

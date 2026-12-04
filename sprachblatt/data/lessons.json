@@ -1,0 +1,2246 @@
+[
+ {
+  "id": "mauerfall",
+  "title": "Als die Mauer fiel",
+  "level": "B2",
+  "topic": "Zeitgeschichte",
+  "summary": "Rekonstruiere einen Abend in Berlin. Mit „als“, „erst als“ und dem Plusquamperfekt machst du die Reihenfolge der Ereignisse klar.",
+  "source": {
+   "label": "Landesdenkmalamt Berlin · Bornholmer Straße",
+   "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-647238.php"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was war schon geschehen, bevor sich die Schranke für die Menge öffnete?",
+    "options": [
+     "Die Menschen hatten die Öffnung erst am nächsten Morgen erwartet.",
+     "Die Menge hatte den Übergang bereits ungehindert passiert.",
+     "Die Nachricht hatte die Runde gemacht."
+    ],
+    "answers": [
+     "Die Nachricht hatte die Runde gemacht."
+    ],
+    "explanation": "Das Plusquamperfekt „hatte die Runde gemacht“ ordnet die Nachricht vor der späteren Öffnung ein.",
+    "context": "Berlin, 9. November 1989. Nach einer Pressekonferenz verbreitet sich die Nachricht einer neuen Reiseregelung. An der Bornholmer Straße sammeln sich Menschen. Die Nachricht ist schon Stunden alt, als der Übergang in der Nacht für die Menge geöffnet wird."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "___ die Nachricht im Radio kam, war die Grenze noch geschlossen.",
+    "answers": [
+     "Als"
+    ],
+    "explanation": "Ein einmaliges Ereignis in der Vergangenheit leitet man hier mit „als“ ein.",
+    "context": "Setze die temporale Konjunktion für einen einmaligen Zeitpunkt ein."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Erst“.",
+    "answers": [
+     "Erst als die Schranke hochging, glaubte sie dem Bericht."
+    ],
+    "explanation": "Nach dem vorangestellten Nebensatz folgt das finite Verb „glaubte“. „Erst“ hebt die Verzögerung hervor."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Wann hatte sich der Bruder auf den Weg gemacht?",
+    "options": [
+     "Bevor die Sprecherin die Meldung hörte.",
+     "Während die beiden zusammen in der Küche standen.",
+     "Erst nach dem gemeinsamen Telefonat."
+    ],
+    "answers": [
+     "Bevor die Sprecherin die Meldung hörte."
+    ],
+    "explanation": "„Da schon unterwegs“ bezeichnet einen Zustand, der beim Hören der Meldung bereits bestand.",
+    "audio": "Ich hörte die Meldung in der Küche. Mein Bruder war da schon unterwegs. Erst viel später telefonierten wir wieder miteinander."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere nur die Wortstellung. Schreibe den ganzen Satz.",
+    "prompt": "Nachdem die Nachricht sich verbreitet hatte, die Menschen gingen zum Übergang.",
+    "answers": [
+     "Nachdem die Nachricht sich verbreitet hatte, gingen die Menschen zum Übergang.",
+     "Nachdem sich die Nachricht verbreitet hatte, gingen die Menschen zum Übergang."
+    ],
+    "explanation": "Der gesamte Nebensatz besetzt die erste Position des Hauptsatzes. Darauf folgt „gingen“."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Wie klärst du höflich, was sie selbst gesehen hat?",
+    "options": [
+     "Weshalb haben Sie die Schranke selbst geöffnet?",
+     "Haben Sie das Öffnen beobachtet, oder war die Schranke bereits offen?",
+     "Bestätigen Sie also, dass vorher niemand dort war?"
+    ],
+    "answers": [
+     "Haben Sie das Öffnen beobachtet, oder war die Schranke bereits offen?"
+    ],
+    "explanation": "Die erste Frage unterscheidet einen beobachteten Zustand von einem beobachteten Vorgang.",
+    "context": "Du interviewst eine fiktive Zeitzeugin. Sie sagt: „Als ich dort ankam, war die Schranke oben.“"
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Als wir den Übergang erreichten, war die Schranke bereits offen.",
+    "answers": [
+     "Als wir den Übergang erreichten, war die Schranke bereits offen."
+    ],
+    "explanation": "„Bereits“ macht deutlich, dass die Öffnung vor der Ankunft lag."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Erst am nächsten Morgen begriff ich, was sich in dieser Nacht verändert hatte.",
+    "audio": "Erst am nächsten Morgen begriff ich, was sich in dieser Nacht verändert hatte.",
+    "answers": [
+     "Erst am nächsten Morgen begriff ich, was sich in dieser Nacht verändert hatte."
+    ],
+    "explanation": "Die Stimme kann nach „begriff ich“ kurz ruhen. Das Verb „hatte“ schließt den Nebensatz ab."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "By then, the border was already open. (Beginne mit „Da“ oder „Zu diesem Zeitpunkt“.)",
+    "answers": [
+     "Da war die Grenze schon offen.",
+     "Da war die Grenze bereits offen.",
+     "Da war die Grenze schon geöffnet.",
+     "Da war die Grenze bereits geöffnet.",
+     "Zu diesem Zeitpunkt war die Grenze bereits offen.",
+     "Zu diesem Zeitpunkt war die Grenze schon offen.",
+     "Zu diesem Zeitpunkt war die Grenze bereits geöffnet.",
+     "Zu diesem Zeitpunkt war die Grenze schon geöffnet."
+    ],
+    "explanation": "Das Zeitadverb „schon“ oder „bereits“ setzt die Öffnung vor den Bezugspunkt."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe eine kurze Erinnerung aus der Sicht einer erfundenen Anwohnerin. Ordne drei Ereignisse: die Meldung hören, zum Übergang gehen, jemanden anrufen.",
+   "model": "Als ich die Meldung hörte, hatte meine Schwester das Haus schon verlassen. Ich ging zum Übergang. Erst als ich wieder zu Hause war, rief ich sie an.",
+   "criteria": [
+    "Die Reihenfolge ist eindeutig.",
+    "Eine Form im Plusquamperfekt kennzeichnet eine frühere Handlung.",
+    "Die Stimme klingt wie eine persönliche Erinnerung."
+   ]
+  }
+ },
+ {
+  "id": "luftballons",
+  "title": "Wenn ein Zeichen trügt",
+  "level": "B2",
+  "topic": "Musik",
+  "summary": "An Nenas „99 Luftballons“ übst du, eine Verwechslung, ihre Folgen und eine bloße Vermutung auseinanderzuhalten.",
+  "source": {
+   "label": "Deutschlandfunk Kultur · 40 Jahre „99 Luftballons“",
+   "url": "https://www.deutschlandfunkkultur.de/40-jahre-99-luftballons-nena-102.html"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Formulierung trifft diesen Gedanken?",
+    "options": [
+     "Die Ursache der Gefahr bleibt von jeder Deutung unabhängig.",
+     "Eine Deutung macht aus einem harmlosen Signal eine vermeintliche Bedrohung.",
+     "Ein richtig erkanntes Warnsignal verhindert die Eskalation."
+    ],
+    "answers": [
+     "Eine Deutung macht aus einem harmlosen Signal eine vermeintliche Bedrohung."
+    ],
+    "explanation": "„Vermeintlich“ bezeichnet etwas, das dafür gehalten wird, tatsächlich aber etwas anderes ist.",
+    "context": "Nenas Lied „99 Luftballons“ erschien 1983. Es erzählt von einer bedrohlichen Kette von Reaktionen auf einen harmlosen Anlass. Stell dir eine Besprechung des Liedes vor: „Die Gefahr entsteht daraus, wie ein Zeichen gelesen wird.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Beobachter hielten das harmlose Signal ___ eine Warnung.",
+    "answers": [
+     "für"
+    ],
+    "explanation": "Die Konstruktion lautet „jemanden oder etwas für etwas halten“."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Weil“.",
+    "answers": [
+     "Weil sie das Signal falsch deuteten, lösten sie Alarm aus."
+    ],
+    "explanation": "Beim trennbaren Verb „auslösen“ steht „aus“ im Hauptsatz am Ende."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Was lässt „angeblich“ offen?",
+    "options": [
+     "Ob die behauptete Gefahr tatsächlich bestand.",
+     "Ob jemand eine Gefahr behauptete.",
+     "Ob „Bedrohung“ ein Substantiv ist."
+    ],
+    "answers": [
+     "Ob die behauptete Gefahr tatsächlich bestand."
+    ],
+    "explanation": "„Angeblich“ verweist auf eine fremde Behauptung und signalisiert mögliche Distanz.",
+    "context": "Der Redakteur schreibt: „Eine angebliche Bedrohung setzte die Ereignisse in Gang.“"
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "auslösen",
+      "in Gang setzen"
+     ],
+     [
+      "verwechseln",
+      "irrtümlich für etwas anderes halten"
+     ],
+     [
+      "sich zuspitzen",
+      "ernster werden"
+     ]
+    ],
+    "answers": [
+     "auslösen",
+     "verwechseln",
+     "sich zuspitzen"
+    ],
+    "explanation": "„Auslösen“ bezeichnet den Beginn, „sich zuspitzen“ die Entwicklung einer Lage."
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Anlass und Ursache sind in dieser Geschichte zweierlei.",
+    "answers": [
+     "Anlass und Ursache sind in dieser Geschichte zweierlei."
+    ],
+    "explanation": "„Zweierlei“ bleibt hier klein und unterscheidet zwei Begriffe."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Wie machst du die Gattung klar?",
+    "options": [
+     "Es lässt sich nur mit Kenntnis eines bestimmten militärischen Geheimberichts verstehen.",
+     "Es entwirft ein erfundenes Szenario, das eine reale Angst der Zeit aufgreift.",
+     "Es berichtet von einem nachgewiesenen Zwischenfall mit genau diesem Verlauf."
+    ],
+    "answers": [
+     "Es entwirft ein erfundenes Szenario, das eine reale Angst der Zeit aufgreift."
+    ],
+    "explanation": "Ein Szenario kann zeittypische Ängste ausdrücken und zugleich erfunden sein.",
+    "context": "Eine Freundin sagt nach dem Hören: „Also gibt das Lied einen Tatsachenbericht wieder?“"
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Ein Zeichen wird erst dadurch zur Warnung, dass jemand es als Warnung deutet.",
+    "audio": "Ein Zeichen wird erst dadurch zur Warnung, dass jemand es als Warnung deutet.",
+    "answers": [
+     "Ein Zeichen wird erst dadurch zur Warnung, dass jemand es als Warnung deutet."
+    ],
+    "explanation": "Nach „dadurch“ weist die Betonung voraus auf den erklärenden Dass-Satz."
+   }
+  ],
+  "atelier": {
+   "prompt": "Erkläre einer Person, die das Lied nicht kennt, in drei oder vier Sätzen, wie aus einem harmlosen Anlass eine Eskalation werden kann. Erfinde ein eigenes Beispiel.",
+   "model": "Ein entferntes Licht wird für ein Warnsignal gehalten. Weil die Beobachter ihre Vermutung ungeprüft weitergeben, reagieren andere auf eine vermeintliche Gefahr. So bekommt ein harmloser Anlass Folgen, die niemand beabsichtigt hat.",
+   "criteria": [
+    "Anlass, Deutung und Folge sind unterscheidbar.",
+    "„Für etwas halten“ oder eine gleichwertige Wendung ist korrekt eingesetzt.",
+    "Dein Beispiel ist als erfundene Situation erkennbar."
+   ]
+  }
+ },
+ {
+  "id": "lola",
+  "title": "Drei Anläufe für Lola",
+  "level": "B2",
+  "topic": "Film",
+  "summary": "Tom Tykwers „Lola rennt“ liefert den Stoff für irreale Bedingungssätze über verpasste Möglichkeiten.",
+  "source": {
+   "label": "DFF · filmportal.de, Lola rennt",
+   "url": "https://www.filmportal.de/film/lola-rennt_5eaa6761762f44d6bbc15718c87b9795"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was setzt sein Beispielsatz bei üblicher Lesart voraus?",
+    "options": [
+     "Der Bus fährt erst in der Zukunft.",
+     "Sie hat den Bus genommen und war trotzdem spät dran.",
+     "In dem betrachteten Verlauf hat sie den Bus verpasst."
+    ],
+    "answers": [
+     "In dem betrachteten Verlauf hat sie den Bus verpasst."
+    ],
+    "explanation": "Der irreale Bedingungssatz blickt auf eine verpasste Möglichkeit zurück.",
+    "context": "Tom Tykwers Film „Lola rennt“ (1998) spielt Varianten eines Laufs durch Berlin durch. Ein Filmgast erfindet ein eigenes Beispiel: „Hätte Lola den Bus erwischt, wäre sie früher dort gewesen.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Wenn Lola früher losgelaufen ___, hätte sie weniger Zeit verloren.",
+    "answers": [
+     "wäre"
+    ],
+    "explanation": "„Loslaufen“ bildet das Perfekt mit „sein“, hier im Konjunktiv II."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Hätte“.",
+    "answers": [
+     "Hätte sie gezögert, wäre ihr der Zug entgangen."
+    ],
+    "explanation": "Ohne „wenn“ kann der Bedingungssatz mit dem finiten Verb beginnen."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche knappe Paraphrase passt?",
+    "options": [
+     "Sie holte ihn ohne Mühe ein.",
+     "Sie beabsichtigte nie, ihn einzuholen.",
+     "Sie kam nahe heran, erreichte ihn aber nicht."
+    ],
+    "answers": [
+     "Sie kam nahe heran, erreichte ihn aber nicht."
+    ],
+    "explanation": "„Fast hätte“ beschreibt ein knapp verfehltes Ergebnis.",
+    "context": "„Fast hätte sie ihn eingeholt.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Was legt die Sprecherin nahe?",
+    "options": [
+     "Die Pause war schon vor dem Start eingeplant.",
+     "Die Ampel war bei beiden Versuchen defekt.",
+     "Bei ihrem Eintreffen war die Ampel nicht mehr grün."
+    ],
+    "answers": [
+     "Bei ihrem Eintreffen war die Ampel nicht mehr grün."
+    ],
+    "explanation": "Der irreale Rückblick verknüpft die Pause mit dem verpassten Grün.",
+    "audio": "Bei meinem zweiten Versuch blieb ich nur für einen Augenblick stehen. Ohne diese Pause hätte ich die Ampel noch bei Grün erreicht."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere das Hilfsverb im Hauptsatz. Schreibe den ganzen Satz.",
+    "prompt": "Wenn sie gewartet hätte, wäre sie den Anruf verpasst.",
+    "answers": [
+     "Wenn sie gewartet hätte, hätte sie den Anruf verpasst."
+    ],
+    "explanation": "„Verpassen“ bildet das Perfekt mit „haben“, auch in der irrealen Vergangenheit."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Wäre die Tür nur einen Moment länger offen geblieben, hätte sie ihn noch erreicht.",
+    "audio": "Wäre die Tür nur einen Moment länger offen geblieben, hätte sie ihn noch erreicht.",
+    "answers": [
+     "Wäre die Tür nur einen Moment länger offen geblieben, hätte sie ihn noch erreicht."
+    ],
+    "explanation": "Die Pause nach „geblieben“ trennt Bedingung und mögliche Folge."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "She almost missed the bus. (Beginne mit „Fast“ und verwende „verpassen“.)",
+    "answers": [
+     "Fast hätte sie den Bus verpasst.",
+     "Fast hat sie den Bus verpasst."
+    ],
+    "explanation": "Beide Fassungen können das knapp vermiedene Ereignis ausdrücken. Der Konjunktiv II kennzeichnet die ausgebliebene Möglichkeit besonders deutlich."
+   }
+  ],
+  "atelier": {
+   "prompt": "Erfinde zwei mögliche Verläufe einer Begegnung auf dem Weg ins Kino. Stelle den tatsächlichen und den knapp verpassten Verlauf gegenüber.",
+   "model": "Ich blieb vor dem Kino stehen und bemerkte die Bekannte auf der anderen Straßenseite. Wäre ich sofort hineingegangen, hätte ich sie verpasst. Wir hätten dann erst später erfahren, dass wir denselben Film sehen wollten.",
+   "criteria": [
+    "Der reale Verlauf steht im Indikativ.",
+    "Mindestens eine verpasste Möglichkeit steht im Konjunktiv II der Vergangenheit.",
+    "Die beiden Verläufe widersprechen einander nicht."
+   ]
+  }
+ },
+ {
+  "id": "frauenstimmrecht",
+  "title": "Eine Stimme auf Bundesebene",
+  "level": "B2",
+  "topic": "Gesellschaft",
+  "summary": "Am Schweizer Frauenstimmrecht übst du, die Reichweite einer Aussage präzise zu begrenzen.",
+  "source": {
+   "label": "Schweizerische Eidgenossenschaft · 50 Jahre Frauenstimmrecht",
+   "url": "https://www.uvek.admin.ch/de/50-jahre-frauenstimmrecht"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welches Problem hat sie entdeckt?",
+    "options": [
+     "Die Tafel behauptet, die Abstimmung sei erst im folgenden Jahr erfolgt.",
+     "Die Tafel setzt Wahlrecht und Leserecht gleich.",
+     "Die Tafel überträgt eine Aussage über den Bund auf sämtliche kantonalen Rechte."
+    ],
+    "answers": [
+     "Die Tafel überträgt eine Aussage über den Bund auf sämtliche kantonalen Rechte."
+    ],
+    "explanation": "„Auf eidgenössischer Ebene“ beschränkt den Geltungsbereich auf den Bund.",
+    "context": "1971 erhielten Frauen das Stimm- und Wahlrecht auf eidgenössischer Ebene. Ein Verein plant eine Tafel mit dem Satz: „Ab 1971 galten alle politischen Rechte in jedem Kanton.“ Eine Historikerin bittet darum, den Satz zu ändern."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Einführung auf Bundesebene ist von der Entwicklung in den Kantonen ___ unterscheiden.",
+    "answers": [
+     "zu"
+    ],
+    "explanation": "Die Wendung „ist zu unterscheiden“ drückt hier die Notwendigkeit einer Unterscheidung aus."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "eidgenössisch",
+      "den schweizerischen Bund betreffend"
+     ],
+     [
+      "kantonal",
+      "einen Kanton betreffend"
+     ],
+     [
+      "kommunal",
+      "eine Gemeinde betreffend"
+     ]
+    ],
+    "answers": [
+     "eidgenössisch",
+     "kantonal",
+     "kommunal"
+    ],
+    "explanation": "Die Adjektive benennen verschiedene politische Ebenen."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Warum gibt es zwei Darstellungen?",
+    "options": [
+     "Der Landeswert kann regionale Unterschiede verdecken.",
+     "Die kleineren Karten zeigen eine andere Wahlperiode.",
+     "Die Ausstellung stellt die nationalen Zahlen grundsätzlich infrage."
+    ],
+    "answers": [
+     "Der Landeswert kann regionale Unterschiede verdecken."
+    ],
+    "explanation": "Ein Gesamtwert allein beschreibt die Verteilung seiner Einzelwerte nicht.",
+    "audio": "Für unsere Ausstellung zeigen wir zuerst das Ergebnis im ganzen Land. Die Karten zu einzelnen Kantonen hängen daneben. Aus dem Gesamtergebnis lassen sich deren Ergebnisse nicht einfach ablesen."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Auf“.",
+    "answers": [
+     "Auf Bundesebene galt das Recht seit der Abstimmung."
+    ],
+    "explanation": "Die vorangestellte Ortsangabe besetzt das Vorfeld, das finite Verb folgt."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort erklärt den Begriff genau?",
+    "options": [
+     "Hier geht es ausschließlich um die Einwohner Ihrer Gemeinde.",
+     "Hier ist die politische Ebene der gesamten Schweiz gemeint.",
+     "Damit bezeichnet man die Versammlung eines einzelnen Kantons."
+    ],
+    "answers": [
+     "Hier ist die politische Ebene der gesamten Schweiz gemeint."
+    ],
+    "explanation": "Das Wort verweist in diesem Zusammenhang auf den schweizerischen Bund.",
+    "context": "Ein Besucher fragt: „Eidgenössisch – meinen Sie damit meinen Wohnort?“"
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Das Ergebnis galt auf Bundesebene; die kantonale Entwicklung verlief unterschiedlich.",
+    "answers": [
+     "Das Ergebnis galt auf Bundesebene; die kantonale Entwicklung verlief unterschiedlich."
+    ],
+    "explanation": "„Kantonal“ spezifiziert die politische Ebene. Beim Diktat zählt vor allem die Wortfolge."
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Der landesweite Wert allein erklärt die Unterschiede zwischen den Kantonen nicht.",
+    "answers": [
+     "Der landesweite Wert allein erklärt die Unterschiede zwischen den Kantonen nicht."
+    ],
+    "explanation": "Bei „landesweit“ bezeichnet der erste Bestandteil den räumlichen Umfang des Werts."
+   }
+  ],
+  "atelier": {
+   "prompt": "Entwirf eine Tafel für eine kleine Ausstellung. Erkläre den Unterschied zwischen nationaler und kantonaler Ebene an diesem Beispiel in klarer Sprache.",
+   "model": "1971 erhielten Schweizerinnen das Stimm- und Wahlrecht auf Bundesebene. Damit war die politische Beteiligung an nationalen Entscheidungen geregelt. Wer die Lage in einem einzelnen Kanton verstehen möchte, muss dessen eigene Geschichte betrachten.",
+   "criteria": [
+    "1971 ist richtig eingeordnet.",
+    "„Eidgenössisch“ wird so erklärt, dass ein Gast aus dem Ausland es versteht.",
+    "Der Text schreibt keinem unbelegten Kanton ein bestimmtes Datum zu."
+   ]
+  }
+ },
+ {
+  "id": "kraftwerk",
+  "title": "Wie eine Straße klingt",
+  "level": "B2",
+  "topic": "Musik",
+  "summary": "Beschreibe Kraftwerks „Autobahn“ mit dem Wortschatz für Klangeindrücke und vergleiche Hören mit Sehen.",
+  "source": {
+   "label": "Schweizer Radio und Fernsehen · Kraftwerks „Autobahn“",
+   "url": "https://www.srf.ch/kultur/musik/musikalischer-meilenstein-mit-vollgas-in-die-hitparade-kraftwerks-autobahn-wird-50"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Wie hängen Dauer und Wahrnehmung hier zusammen?",
+    "options": [
+     "Der Rhythmus verändert sich nachweislich immer schneller.",
+     "Mit zunehmender Dauer hört die Person weniger Einzelheiten.",
+     "Längeres Zuhören lässt Unterschiede stärker hervortreten."
+    ],
+    "answers": [
+     "Längeres Zuhören lässt Unterschiede stärker hervortreten."
+    ],
+    "explanation": "„Je … desto“ setzt zwei Veränderungen miteinander in Beziehung.",
+    "context": "Kraftwerks „Autobahn“ erschien 1974. Für einen Hörclub formuliert jemand diesen Eindruck: „Je länger ich denselben Rhythmus höre, desto deutlicher fallen mir kleine Abweichungen auf.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Je gleichmäßiger der Puls wirkt, ___ stärker fällt eine Pause auf.",
+    "answers": [
+     "desto",
+     "umso"
+    ],
+    "explanation": "„Je … desto“ und „je … umso“ verbinden zwei Steigerungen."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Obwohl“.",
+    "answers": [
+     "Obwohl das Motiv wiederkehrt, wirkt es jedes Mal anders."
+    ],
+    "explanation": "„Obwohl“ leitet einen Einwand ein, der das Ergebnis nicht verhindert."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welchen Schluss erlaubt der Bericht?",
+    "options": [
+     "Der helle Ton setzt erwiesenermaßen erst beim zweiten Abspielen ein.",
+     "Der helle Ton wurde der Sprecherin später bewusst.",
+     "Das Brummen verschwand, sobald der helle Ton einsetzte."
+    ],
+    "answers": [
+     "Der helle Ton wurde der Sprecherin später bewusst."
+    ],
+    "explanation": "„Auffallen“ bezeichnet den Moment der Wahrnehmung, nicht zwingend den Beginn des Geräuschs.",
+    "audio": "Zuerst nahm ich nur das tiefe Brummen wahr. Erst beim zweiten Hören fiel mir darüber ein heller Ton auf. Ob er vorher schon da war, kann ich nicht sagen."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "anschwellen",
+      "allmählich lauter werden"
+     ],
+     [
+      "verklingen",
+      "allmählich verhallen"
+     ],
+     [
+      "wiederkehren",
+      "erneut zu hören sein"
+     ]
+    ],
+    "answers": [
+     "anschwellen",
+     "verklingen",
+     "wiederkehren"
+    ],
+    "explanation": "Die Verben unterscheiden Lautstärkeverlauf, Ende und Wiederholung."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "The sound reminds me of a journey. (Verwende „erinnern“.)",
+    "answers": [
+     "Der Klang erinnert mich an eine Reise.",
+     "Der Ton erinnert mich an eine Reise.",
+     "Das Geräusch erinnert mich an eine Reise.",
+     "Der Sound erinnert mich an eine Reise."
+    ],
+    "explanation": "„Jemanden an etwas erinnern“ verlangt „an“ mit Akkusativ."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Was zunächst eintönig klang, bekam beim zweiten Hören Konturen.",
+    "audio": "Was zunächst eintönig klang, bekam beim zweiten Hören Konturen.",
+    "answers": [
+     "Was zunächst eintönig klang, bekam beim zweiten Hören Konturen."
+    ],
+    "explanation": "Betone „zunächst“ und „beim zweiten Hören“, um die Veränderung hörbar zu machen."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welcher Ausdruck trägt die klarere negative Wertung?",
+    "options": [
+     "„bleibt“",
+     "„Rhythmus“",
+     "„eintönig“"
+    ],
+    "answers": [
+     "„eintönig“"
+    ],
+    "explanation": "„Eintönig“ bewertet mangelnde Abwechslung. „Beharrlich“ kann gerade als Anerkennung von Ausdauer gemeint sein.",
+    "context": "„Der Rhythmus bleibt beharrlich.“ – „Der Rhythmus wirkt eintönig.“"
+   }
+  ],
+  "atelier": {
+   "prompt": "Beschreibe für einen Hörclub einen Klangeindruck in vier Sätzen. Verwende einen Vergleich und zeige, wie sich dein Eindruck beim Wiederhören verändert.",
+   "model": "Zuerst klang das Brummen für mich wie ein ferner Motor. Beim zweiten Hören fiel mir eine helle Linie darüber auf. Je länger ich zuhörte, desto weniger gleichförmig erschien mir das Stück. Ob die Linie neu einsetzt oder ob ich sie nur spät wahrnehme, lasse ich offen.",
+   "criteria": [
+    "Ein konkreter Klang ist beschrieben.",
+    "Der Vergleich macht den Eindruck nachvollziehbar.",
+    "Persönlicher Eindruck und Behauptung über die Aufnahme bleiben unterscheidbar."
+   ]
+  }
+ },
+ {
+  "id": "bernauer",
+  "title": "Die Straße vor dem Fenster",
+  "level": "B2",
+  "topic": "Stadtgeschichte",
+  "summary": "Lies eine Berliner Straße als Karte. Übe Lage, Richtung und eindeutige Ortsangaben.",
+  "source": {
+   "label": "Landesdenkmalamt Berlin · Bernauer Straße",
+   "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bernauer-strasse-648145.php"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Beschriftung passt zur Skizze?",
+    "options": [
+     "Haus und unmittelbar davor liegender Gehweg gehörten zu unterschiedlichen Teilen Berlins.",
+     "Nur die oberen Stockwerke der Häuser lagen auf der anderen Seite.",
+     "Die Grenze verlief dort immer in der Mitte der Fahrbahn."
+    ],
+    "answers": [
+     "Haus und unmittelbar davor liegender Gehweg gehörten zu unterschiedlichen Teilen Berlins."
+    ],
+    "explanation": "„Davor“ bezieht sich auf die Häuser. Der Gehweg lag unmittelbar an deren Fassade.",
+    "context": "An einem Abschnitt der Bernauer Straße in Berlin gehörten 1961 die Häuser auf der einen Straßenseite zu Ost-Berlin, der Gehweg davor zu West-Berlin. Auf einer Skizze sieht die Linie unscheinbar aus. Für die Bewohner konnte bereits der Schritt aus einem Haus politisch folgenreich sein."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Besucherin trat aus dem Haus auf ___ Gehweg. (bestimmter Artikel)",
+    "answers": [
+     "den"
+    ],
+    "explanation": "Die gerichtete Bewegung „auf den Gehweg“ verlangt hier den Akkusativ."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welchen Unterschied markiert der Kasus?",
+    "options": [
+     "Standort und Zielrichtung.",
+     "Freiwillige und erzwungene Bewegung.",
+     "Vergangenheit und Gegenwart."
+    ],
+    "answers": [
+     "Standort und Zielrichtung."
+    ],
+    "explanation": "Dativ bezeichnet hier den Ort, Akkusativ das Ziel des Schritts.",
+    "context": "„Sie stand auf dem Gehweg“ und „Sie trat auf den Gehweg“."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Die“.",
+    "answers": [
+     "Die Grenze verlief unmittelbar vor den Fenstern des Hauses."
+    ],
+    "explanation": "„Vor“ steht bei dieser Lageangabe mit Dativ Plural: „vor den Fenstern“."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Was korrigiert der Plan?",
+    "options": [
+     "Das Aufnahmedatum der Kamera.",
+     "Die damalige Lage der Häuser.",
+     "Die Deutung des Fotos."
+    ],
+    "answers": [
+     "Die Deutung des Fotos."
+    ],
+    "explanation": "„Sich täuschen lassen“ beschreibt eine Fehlinterpretation des sichtbaren Eindrucks.",
+    "audio": "Auf meinem Foto scheint die Straßenmitte die Grenze zu bilden. Erst der Plan erklärt mir, dass ich mich von der Perspektive täuschen ließ."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere den Kasus nach „gegenüber“. Schreibe den ganzen Satz.",
+    "prompt": "Die Führung beginnt gegenüber den alten Haus.",
+    "answers": [
+     "Die Führung beginnt gegenüber dem alten Haus.",
+     "Die Führung beginnt gegenüber dem alten Hause."
+    ],
+    "explanation": "„Gegenüber“ verlangt hier den Dativ Singular."
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Die Linie auf dem Plan verlief direkt vor der Fassade.",
+    "answers": [
+     "Die Linie auf dem Plan verlief direkt vor der Fassade."
+    ],
+    "explanation": "„Verlaufen“ beschreibt hier die Lage einer Grenze, nicht die Bewegung einer Person."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "She stood opposite the house. (Verwende „gegenüber“ und „Haus“.)",
+    "answers": [
+     "Sie stand dem Haus gegenüber.",
+     "Sie stand gegenüber dem Haus.",
+     "Sie stand dem Hause gegenüber.",
+     "Sie stand gegenüber dem Hause."
+    ],
+    "explanation": "„Gegenüber“ kann vor oder nach dem Bezugswort stehen und verlangt hier den Dativ."
+   }
+  ],
+  "atelier": {
+   "prompt": "Beschreibe einem Gast ohne Stadtplan, welche Besonderheit die Lage der Häuser an diesem Abschnitt der Bernauer Straße hatte.",
+   "model": "Stellen Sie sich vor, Sie stehen draußen auf dem Gehweg direkt vor einem Haus. An diesem Abschnitt lag der Gehweg in West-Berlin, das Haus dahinter in Ost-Berlin. Schon der Schritt aus dem Haus führte damit auf die andere Seite der Grenze.",
+   "criteria": [
+    "Die Beschreibung kommt ohne Zeigegeste aus.",
+    "Ort und Bewegungsrichtung sind sprachlich unterschieden.",
+    "Die Aussage bleibt auf den betreffenden Abschnitt begrenzt."
+   ]
+  }
+ },
+ {
+  "id": "warschau",
+  "title": "Was eine Geste sagt",
+  "level": "C1",
+  "topic": "Zeitgeschichte",
+  "summary": "Beschreibe Willy Brandts Kniefall von 1970. Indirekte Rede und präzise Verben helfen, Beobachtung und zugeschriebene Absicht zu unterscheiden.",
+  "source": {
+   "label": "Bundesarchiv · Kniefall in Warschau",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/kniefall-von-willy-brandt-in-warschau/"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Art von Beleg braucht vor allem der zweite Satz?",
+    "options": [
+     "Eine Aufnahme, auf der das Denkmal vollständig zu sehen ist.",
+     "Ein zweites Foto derselben Körperhaltung.",
+     "Eine Quelle dafür, dass Brandt diese Absicht hatte."
+    ],
+    "answers": [
+     "Eine Quelle dafür, dass Brandt diese Absicht hatte."
+    ],
+    "explanation": "„Wollte“ schreibt dem Handelnden einen inneren Beweggrund zu. Weitere Bilder der Bewegung reichen dafür allein nicht aus.",
+    "context": "Am 7. Dezember 1970 kniete Willy Brandt in Warschau vor dem Denkmal für die Helden des Ghettos nieder. Eine Bildredakteurin unterscheidet zwei Sätze: „Brandt kniete nieder“ und „Mit der Geste wollte er für andere sprechen.“ Der erste lässt sich auf einer Bildfolge überprüfen. Für den zweiten fordert sie einen Beleg."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Der Fotograf erklärte später, die Geste ___ ihn überrascht. (Konjunktiv I von „haben“)",
+    "answers": [
+     "habe"
+    ],
+    "explanation": "Im Bericht der Redaktion bleibt die Erinnerung dem Fotografen zugeschrieben."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Lesart ist hier bei einem Bericht über die Vergangenheit naheliegend?",
+    "options": [
+     "Jemand verlangt im Nachhinein, dass er länger schweigt.",
+     "Die Autorin verbürgt sich persönlich für die Dauer des Schweigens.",
+     "Andere berichten von einem längeren Schweigen."
+    ],
+    "answers": [
+     "Andere berichten von einem längeren Schweigen."
+    ],
+    "explanation": "„Sollen“ mit Infinitiv Perfekt kann eine fremde Auskunft wiedergeben.",
+    "context": "„Brandt soll lange geschwiegen haben.“"
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Wie“.",
+    "answers": [
+     "Wie die Besucherin berichtete, habe sie die Geste anders verstanden."
+    ],
+    "explanation": "Der eingeschobene Quellenhinweis und der Konjunktiv I markieren die fremde Perspektive."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Gegen welchen Schluss richtet sich der letzte Satz?",
+    "options": [
+     "Eine Fotografie könne die Haltung eines Menschen unter Umständen zeigen.",
+     "Eine Grenze der Aussagekraft mache eine Quelle insgesamt unbrauchbar.",
+     "Ein Einzelbild reiche zur Messung einer Zeitspanne nicht aus."
+    ],
+    "answers": [
+     "Eine Grenze der Aussagekraft mache eine Quelle insgesamt unbrauchbar."
+    ],
+    "explanation": "„Gleichwohl“ erhält einen Teil des Beweiswerts trotz der zuvor genannten Einschränkung.",
+    "audio": "Die Länge des Schweigens lässt sich auf dem Einzelbild nicht feststellen. Das Bild ist gleichwohl ein Beleg für die Körperhaltung. Wer beides auseinanderhält, erklärt das Foto damit nicht für wertlos."
+   },
+   {
+    "type": "edit",
+    "instruction": "Forme in indirekte Rede mit Konjunktiv I um. Behalte „Die Besucherin sagte“ bei.",
+    "prompt": "Die Besucherin sagte: „Die Aufnahme hat mich überrascht.“",
+    "answers": [
+     "Die Besucherin sagte, die Aufnahme habe sie überrascht.",
+     "Die Besucherin sagte, dass die Aufnahme sie überrascht habe."
+    ],
+    "explanation": "Aus „mich“ wird bei der Wiedergabe „sie“. Der Konjunktiv „habe“ bewahrt die Zuschreibung."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Wie begründest du eine quellennahe Änderung?",
+    "options": [
+     "Die Körperhaltung ist sichtbar. Für diesen persönlichen Beweggrund bräuchten wir eine weitere Quelle.",
+     "Die sichtbare Geste schließt ein persönliches Motiv eindeutig aus.",
+     "Ein Foto kann nur dann ausgestellt werden, wenn der Fotograf die Absicht erraten hat."
+    ],
+    "answers": [
+     "Die Körperhaltung ist sichtbar. Für diesen persönlichen Beweggrund bräuchten wir eine weitere Quelle."
+    ],
+    "explanation": "Quellenkritik begrenzt den Anspruch einer Aussage, ohne unbelegte Gegenbehauptungen einzuführen.",
+    "context": "Für eine Bildunterschrift liegt nur die Aufnahme vor. Jemand schlägt vor: „Er fühlte sich persönlich schuldig.“"
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Die Beobachterin sagt, sie erinnere sich an die Geste, über ihren Anlass könne sie jedoch nur Vermutungen anstellen.",
+    "audio": "Die Beobachterin sagt, sie erinnere sich an die Geste, über ihren Anlass könne sie jedoch nur Vermutungen anstellen.",
+    "answers": [
+     "Die Beobachterin sagt, sie erinnere sich an die Geste, über ihren Anlass könne sie jedoch nur Vermutungen anstellen."
+    ],
+    "explanation": "Die beiden Konjunktive geben die Stimme der Beobachterin wieder. Eine Pause nach „Geste“ gliedert den Perspektivbericht."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe zwei kurze Bildtexte zum Kniefall. Der erste soll nur die dokumentierte Handlung beschreiben. Der zweite soll eine mögliche Deutung aufnehmen und ihren Status deutlich machen.",
+   "model": "Am 7. Dezember 1970 kniete Willy Brandt in Warschau vor dem Denkmal für die Helden des Ghettos nieder. Die Geste lässt sich als Ausdruck einer Verantwortung lesen, die über persönliche Schuld hinausgeht. Von dieser Deutung auf einen bestimmten privaten Gedanken Brandts zu schließen, ginge weiter.",
+   "criteria": [
+    "Handlung, Ort und Anlass sind korrekt.",
+    "Die Deutung wird als solche markiert.",
+    "Kein innerer Zustand wird als sichtbare Tatsache ausgegeben."
+   ]
+  }
+ },
+ {
+  "id": "goodbye",
+  "title": "Eine Nachricht für Mutter",
+  "level": "C1",
+  "topic": "Film",
+  "summary": "In „Good Bye, Lenin!“ treffen Fürsorge und Täuschung aufeinander. Übe, gegensätzliche Wertungen desselben Handelns fair wiederzugeben.",
+  "source": {
+   "label": "DFF · filmportal.de, Drehbuchpreis für „Good Bye, Lenin!“",
+   "url": "https://www.filmportal.de/thema/drehbuchpreis-fuer-good-bye-lenin"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Worüber streiten die Stimmen hauptsächlich?",
+    "options": [
+     "Darüber, in welchem Staat die Figur ursprünglich aufgewachsen ist.",
+     "Darüber, welcher moralische Gesichtspunkt bei der Beurteilung schwerer wiegt.",
+     "Darüber, ob die beiden unterschiedliche Figuren mit demselben Namen meinen."
+    ],
+    "answers": [
+     "Darüber, welcher moralische Gesichtspunkt bei der Beurteilung schwerer wiegt."
+    ],
+    "explanation": "Einmal steht Fürsorge im Vordergrund, einmal Selbstbestimmung. Der Tatsachenkern bleibt gleich.",
+    "context": "In „Good Bye, Lenin!“ täuscht Alex seiner Mutter nach deren Koma den Fortbestand der DDR vor. Für eine Filmdiskussion skizziert ein Gast zwei Urteile: „Er erspart ihr einen Schock.“ – „Er nimmt ihr die Entscheidung ab, wie sie mit der Wahrheit umgehen will.“ Beide beziehen sich auf dieselbe Handlung."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Alex enthält seiner Mutter die Nachricht ___. (Partikel des Verbs „vorenthalten“)",
+    "answers": [
+     "vor"
+    ],
+    "explanation": "„Vorenthalten“ ist in dieser Verwendung trennbar: „Er enthält ihr die Nachricht vor.“"
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Formulierung legt eine fürsorgliche Deutung schon durch die Wortwahl näher?",
+    "options": [
+     "Beide Verben legen dieselbe fürsorgliche Wertung fest.",
+     "„verschweigt seiner Mutter“",
+     "„verschont seine Mutter“"
+    ],
+    "answers": [
+     "„verschont seine Mutter“"
+    ],
+    "explanation": "„Verschonen“ rahmt das Zurückhalten als Schutz vor einer Belastung.",
+    "context": "„Alex verschont seine Mutter mit der Nachricht.“ – „Alex verschweigt seiner Mutter die Nachricht.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welche Funktion hat „freilich“ hier?",
+    "options": [
+     "Es bestreitet rückwirkend, dass Alex fürsorgliche Motive haben könnte.",
+     "Es erklärt die ethische Frage ausdrücklich für entschieden.",
+     "Es leitet einen Vorbehalt gegenüber einem möglichen Schluss ein."
+    ],
+    "answers": [
+     "Es leitet einen Vorbehalt gegenüber einem möglichen Schluss ein."
+    ],
+    "explanation": "Der Sprecher gesteht das Motiv zu und begrenzt die daraus folgende Rechtfertigung.",
+    "audio": "Man kann Alex zugutehalten, dass er seine Mutter schützen will. Ob der Schutz ihm auch das Recht gibt, für sie zu entscheiden, ist damit freilich noch offen."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Selbst“.",
+    "answers": [
+     "Selbst wenn seine Absicht fürsorglich war, bleibt der Eingriff erklärungsbedürftig."
+    ],
+    "explanation": "„Selbst wenn“ räumt eine mögliche Prämisse ein, ohne die Folgerung aufzugeben."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere die Wortstellung nach „dennoch“. Schreibe beide Teilsätze.",
+    "prompt": "Er erspart seiner Mutter die Nachricht, dennoch er nimmt ihr eine Entscheidung ab.",
+    "answers": [
+     "Er erspart seiner Mutter die Nachricht, dennoch nimmt er ihr eine Entscheidung ab.",
+     "Er erspart seiner Mutter die Nachricht. Dennoch nimmt er ihr eine Entscheidung ab."
+    ],
+    "explanation": "Als Konjunktionaladverb kann „dennoch“ das Vorfeld besetzen. Das finite Verb folgt direkt."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Erwiderung setzt beides um?",
+    "options": [
+     "Wenn er sie schützen wollte, erübrigt sich jede Frage nach ihrer Selbstbestimmung.",
+     "Wer so urteilt, übersieht offenbar den ganzen Film.",
+     "Dein Einwand zur Selbstbestimmung leuchtet mir ein. Ich würde bei der Bewertung zusätzlich seine Schutzabsicht berücksichtigen."
+    ],
+    "answers": [
+     "Dein Einwand zur Selbstbestimmung leuchtet mir ein. Ich würde bei der Bewertung zusätzlich seine Schutzabsicht berücksichtigen."
+    ],
+    "explanation": "Die erste Replik benennt den gegnerischen Maßstab fair und ergänzt einen weiteren.",
+    "context": "Eine Freundin nennt Alex rücksichtslos. Du möchtest widersprechen, ohne ihre Sorge um die Mutter abzutun."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "He withholds the truth from her. (Beginne mit „Er“ und verwende „vorenthalten“.)",
+    "answers": [
+     "Er enthält ihr die Wahrheit vor."
+    ],
+    "explanation": "Das Dativobjekt „ihr“ nennt die betroffene Person. Die abtrennbare Partikel schließt die Verbklammer."
+   }
+  ],
+  "atelier": {
+   "prompt": "Vermittle zwischen zwei Filmclub-Mitgliedern. Eine Person lobt Alex’ Fürsorge, die andere kritisiert seine Täuschung. Gib beiden Seiten ihr stärkstes Argument und formuliere eine offene Frage.",
+   "model": "Für Alex spricht, dass er seine Mutter vor einer Belastung schützen will. Gerade die gut gemeinte Täuschung nimmt ihr jedoch die Möglichkeit, selbst über den Umgang mit der Wahrheit zu entscheiden. Wo endet Rücksicht, wenn nur derjenige, der die Information besitzt, über ihre Zumutbarkeit urteilt?",
+   "criteria": [
+    "Beide Argumente werden in ihrer eigenen Logik wiedergegeben.",
+    "Ein konzessiver oder einschränkender Ausdruck verknüpft sie.",
+    "Die Schlussfrage ist offen und wiederholt keines der Urteile als Voraussetzung."
+   ]
+  }
+ },
+ {
+  "id": "zwentendorf",
+  "title": "Das Kraftwerk, das still blieb",
+  "level": "C1",
+  "topic": "Gesellschaft",
+  "summary": "Die österreichische Abstimmung über Zwentendorf eröffnet ein Sprachlabor für Gegenstand, Mandat und Reichweite politischer Aussagen.",
+  "source": {
+   "label": "Parlament Österreich · Zwentendorf und die Volksabstimmung",
+   "url": "https://www.parlament.gv.at/verstehen/historisches/1945-1995/regierungswechsel-spoe/index.html"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Kritik trifft diesen Schluss genau?",
+    "options": [
+     "Das Gesamtergebnis gibt die individuellen Gründe der Abstimmenden nicht an.",
+     "Das Ergebnis betrifft ausschließlich die Meinung der Nichtwählenden.",
+     "Aus einem knappen Ergebnis lässt sich grundsätzlich kein Sieger bestimmen."
+    ],
+    "answers": [
+     "Das Gesamtergebnis gibt die individuellen Gründe der Abstimmenden nicht an."
+    ],
+    "explanation": "Ein Ergebnis erfasst die abgegebenen Stimmen, aber nicht ohne weitere Daten die Motive dahinter.",
+    "context": "1978 stimmten die Wahlberechtigten in Österreich über die Inbetriebnahme des Kernkraftwerks Zwentendorf ab. Das Nein setzte sich knapp durch. In einer fiktiven Nachbesprechung sagt ein Kommentator: „Damit ist auch geklärt, warum jeder Einzelne so abgestimmt hat.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Zur Abstimmung stand die Frage, ___ das Kraftwerk in Betrieb gehen sollte.",
+    "answers": [
+     "ob"
+    ],
+    "explanation": "„Ob“ leitet eine indirekte Entscheidungsfrage ein."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "die Errichtung",
+      "der Bau einer Anlage"
+     ],
+     [
+      "die Inbetriebnahme",
+      "der Beginn des Betriebs"
+     ],
+     [
+      "die Stilllegung",
+      "das dauerhafte Einstellen des Betriebs"
+     ]
+    ],
+    "answers": [
+     "die Errichtung",
+     "die Inbetriebnahme",
+     "die Stilllegung"
+    ],
+    "explanation": "Für eine genaue Abstimmungsfrage ist entscheidend, welchen Schritt diese Begriffe bezeichnen."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welche Unterscheidung trifft die Sprecherin?",
+    "options": [
+     "Sie trennt das gültige Ergebnis von der behaupteten Breite der Zustimmung.",
+     "Sie setzt Mehrheit mit Einstimmigkeit gleich.",
+     "Sie hält knappe Abstimmungen für rechtlich bedeutungslos."
+    ],
+    "answers": [
+     "Sie trennt das gültige Ergebnis von der behaupteten Breite der Zustimmung."
+    ],
+    "explanation": "„Allerdings“ führt eine Einschränkung ein, die nur die zweite Aussage betrifft.",
+    "audio": "Dass der Vorsprung gering war, ändert am Ausgang der Abstimmung nichts. Es ändert allerdings etwas an der Behauptung, es habe damals einen breiten Konsens gegeben."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Aus“.",
+    "answers": [
+     "Aus der knappen Mehrheit lässt sich kein einhelliges Urteil ableiten."
+    ],
+    "explanation": "„Sich ableiten lassen“ drückt eine mögliche Schlussfolgerung aus. „Einhellig“ wäre deutlich stärker als „mehrheitlich“."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere nur die Wortstellung im Nebensatz und schreibe den ganzen Satz.",
+    "prompt": "Obwohl der Vorsprung war gering, war das Ergebnis eindeutig.",
+    "answers": [
+     "Obwohl der Vorsprung gering war, war das Ergebnis eindeutig."
+    ],
+    "explanation": "Nach „obwohl“ steht das finite Verb am Ende des Nebensatzes."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort wahrt die begriffliche Präzision?",
+    "options": [
+     "Die Frage betraf die Inbetriebnahme der bereits errichteten Anlage.",
+     "Die Frage betraf erst den Standort eines noch zu planenden Kraftwerks.",
+     "Zwischen Bau und Betrieb bestand in dieser Entscheidungsfrage kein Unterschied."
+    ],
+    "answers": [
+     "Die Frage betraf die Inbetriebnahme der bereits errichteten Anlage."
+    ],
+    "explanation": "„Inbetriebnahme“ grenzt den Gegenstand von Bau- und Standortentscheidungen ab.",
+    "context": "Du moderierst die Nachbesprechung. Eine Teilnehmerin fragt: „War das denn eine Abstimmung über Bau oder Betrieb?“"
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Dass eine knappe Mehrheit dagegen war, verrät noch wenig über ihre Beweggründe.",
+    "answers": [
+     "Dass eine knappe Mehrheit dagegen war, verrät noch wenig über ihre Beweggründe."
+    ],
+    "explanation": "Das erste „dass“ leitet den Subjektsatz ein. „Ihre“ nimmt die Mehrheit wieder auf."
+   }
+  ],
+  "atelier": {
+   "prompt": "Erkläre für eine Radiosendung, was die Abstimmung entschied und was aus ihrem Ergebnis allein nicht hervorgeht.",
+   "model": "Auf dem Stimmzettel stand die Inbetriebnahme des Kraftwerks Zwentendorf. Eine knappe Mehrheit sprach sich dagegen aus. Über den Ausgang besteht damit Klarheit. Welche Erwägungen für verschiedene Gruppen ausschlaggebend waren, müssten weitere Quellen zeigen.",
+   "criteria": [
+    "Der Gegenstand der Abstimmung ist genau benannt.",
+    "Knappheit und Eindeutigkeit des Ausgangs werden unterschieden.",
+    "Individuelle Beweggründe werden nicht pauschal zugeschrieben."
+   ]
+  }
+ },
+ {
+  "id": "wenders",
+  "title": "Eine Stadt in zwei Blicken",
+  "level": "C1",
+  "topic": "Film",
+  "summary": "Wim Wenders’ „Der Himmel über Berlin“ schärft den Blick für Perspektive, erlebte Rede und den Wechsel zwischen Innen und Außen.",
+  "source": {
+   "label": "DFF · filmportal.de, Der Himmel über Berlin",
+   "url": "https://www.filmportal.de/film/der-himmel-ueber-berlin_eb0a17e1e4f848afb0ef89c21a3285c4"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was lässt den mittleren Satz als Annäherung an die Figur erscheinen?",
+    "options": [
+     "Das Wort „Fenster“ beweist für sich allein, wer spricht.",
+     "Ausruf und „schon wieder“ tragen eine persönliche Wertung in die Erzählung.",
+     "Der Satz nennt die Gedankenquelle mit einer ausdrücklich vorangestellten Redeeinleitung."
+    ],
+    "answers": [
+     "Ausruf und „schon wieder“ tragen eine persönliche Wertung in die Erzählung."
+    ],
+    "explanation": "Erlebensnähe kann durch subjektive Ausdrücke entstehen, auch ohne „dachte sie“.",
+    "context": "In Wim Wenders’ „Der Himmel über Berlin“ (1987) können Engel die Gedanken der Menschen hören. Hier eine eigens verfasste Miniatur zu diesem Motiv: „Die Frau stieg in den Bus. Schon wieder dieser Platz am Fenster! Draußen zog die Stadt vorbei.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Kamera folgt der Frau, aus ___ Sicht die Straße für einen Moment fremd wirkt. (Relativpronomen im Genitiv)",
+    "answers": [
+     "deren"
+    ],
+    "explanation": "Das Bezugswort „Frau“ ist feminin Singular. Der Genitiv des Relativpronomens lautet „deren“."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welches Wort bindet die Wetterbeschreibung besonders stark an eine bewertende Perspektive?",
+    "options": [
+     "ausgerechnet",
+     "zum",
+     "hinaus"
+    ],
+    "answers": [
+     "ausgerechnet"
+    ],
+    "explanation": "„Ausgerechnet“ lässt erkennen, dass der Zeitpunkt für jemanden besonders unpassend ist.",
+    "context": "„Er sah zum Fenster hinaus. Ausgerechnet heute musste es regnen.“"
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Was“.",
+    "answers": [
+     "Was dem Engel vertraut erschien, blieb der Passantin rätselhaft."
+    ],
+    "explanation": "Die beiden Dative benennen die unterschiedlichen Träger der Wahrnehmung."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Was darf man aus dem Kamerastandort nicht ohne Weiteres folgern?",
+    "options": [
+     "Dass sich der Bildausschnitt außerhalb des Zimmers befindet.",
+     "Dass im Beispiel überhaupt eine räumliche Grenze erwähnt wird.",
+     "Dass dem Publikum auch der innere Zustand der Frau verborgen bleibt."
+    ],
+    "answers": [
+     "Dass dem Publikum auch der innere Zustand der Frau verborgen bleibt."
+    ],
+    "explanation": "Innere Perspektive kann über die Tonspur vermittelt werden, auch bei räumlich distanziertem Bild.",
+    "audio": "Die Kamera bleibt vor der Tür. Trotzdem hören wir einen Gedanken der Frau im Zimmer. Räumlicher Standort und Wissenszugang fallen in diesem Beispiel also auseinander."
+   },
+   {
+    "type": "edit",
+    "instruction": "Verbinde die Sätze mit „hingegen“ direkt nach „die Passantin“. Beginne mit „Der Engel“.",
+    "prompt": "Der Engel hört den Gedanken. Die Passantin hört den Gedanken nicht.",
+    "answers": [
+     "Der Engel hört den Gedanken, die Passantin hingegen nicht.",
+     "Der Engel hört den Gedanken, die Passantin hingegen hört ihn nicht.",
+     "Der Engel hört den Gedanken, die Passantin hingegen hört den Gedanken nicht."
+    ],
+    "explanation": "„Hingegen“ setzt die Figuren kontrastierend zueinander. Die Ellipse vermeidet die Wiederholung."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Was wir sehen, verrät weniger darüber, was die Figur weiß, als wir zunächst vermuten.",
+    "audio": "Was wir sehen, verrät weniger darüber, was die Figur weiß, als wir zunächst vermuten.",
+    "answers": [
+     "Was wir sehen, verrät weniger darüber, was die Figur weiß, als wir zunächst vermuten."
+    ],
+    "explanation": "Die vergleichende Wendung „weniger … als“ überspannt den eingeschobenen Nebensatz."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "der Standort",
+      "der räumliche Beobachtungspunkt"
+     ],
+     [
+      "die Innensicht",
+      "der Zugang zum Erleben einer Figur"
+     ],
+     [
+      "die Zuschreibung",
+      "die Zuordnung eines Merkmals oder Gedankens"
+     ]
+    ],
+    "answers": [
+     "der Standort",
+     "die Innensicht",
+     "die Zuschreibung"
+    ],
+    "explanation": "Kamerastandort, Zugang zum Inneren und interpretierende Zuordnung bezeichnen verschiedene Ebenen der Beschreibung."
+   }
+  ],
+  "atelier": {
+   "prompt": "Erzähle dieselben fünf Sekunden zweimal. Zeige zuerst nur, was von außen sichtbar wäre. Lass danach ein oder zwei Wörter die Wahrnehmung der Figur in den Bericht tragen.",
+   "model": "Außen: Eine Frau stellt ihre Tasche auf den freien Sitz und blickt zur Tür. Innen: Endlich ein freier Sitz. Schon geht die Tür wieder auf. Wie lange würde das dauern?",
+   "criteria": [
+    "Die beiden Fassungen beschreiben dieselbe Situation.",
+    "Die Außenansicht schreibt keine Gedanken zu.",
+    "Die zweite Fassung macht Perspektive durch Wortwahl, Zeitbezug oder Satzform hörbar."
+   ]
+  }
+ },
+ {
+  "id": "gotthard",
+  "title": "Was ein Tunnel bewirkt",
+  "level": "C1",
+  "topic": "Wissenschaft & Technik",
+  "summary": "Am Schweizer Gotthard-Basistunnel unterscheidest du technische Möglichkeiten, politische Ziele und nachgewiesene Wirkungen.",
+  "source": {
+   "label": "Schweizerische Nationalbibliothek · Der Gotthard-Basistunnel von 2016",
+   "url": "https://www.nb.admin.ch/de/der-gotthard-basistunnel-von-2016"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was verändert die Kürzung?",
+    "options": [
+     "Aus einer ermöglichten Entwicklung wird eine als eingetreten dargestellte Wirkung.",
+     "Aus einer Vergangenheit wird eine reine Forderung im Imperativ.",
+     "Aus einer Aussage über Verkehr wird eine Aussage über die Baukosten."
+    ],
+    "answers": [
+     "Aus einer ermöglichten Entwicklung wird eine als eingetreten dargestellte Wirkung."
+    ],
+    "explanation": "„Voraussetzungen schaffen“ lässt offen, in welchem Ausmaß die Möglichkeit genutzt wird.",
+    "context": "Zur Eröffnung des Gotthard-Basistunnels 2016 könnte eine Redaktion schreiben: „Die neue Strecke schafft Voraussetzungen für eine Verlagerung von Verkehr auf die Schiene.“ Ein Kollege kürzt: „Die Strecke hat den Verkehr auf die Schiene verlagert.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die neue Strecke trägt ___ bei, den Bahnverkehr attraktiver zu machen. (Pronominaladverb)",
+    "answers": [
+     "dazu"
+    ],
+    "explanation": "„Zu etwas beitragen“ wird vor einem nachfolgenden Infinitivsatz oft mit „dazu“ aufgenommen."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Paraphrase erhält die Aussagekraft?",
+    "options": [
+     "Der Tunnel erhielt die Genehmigung, den Transport zu erleichtern.",
+     "Vermutlich hat der Tunnel den Transport erleichtert.",
+     "Es ist ausgeschlossen, dass sich der Transport erleichtert hat."
+    ],
+    "answers": [
+     "Vermutlich hat der Tunnel den Transport erleichtert."
+    ],
+    "explanation": "„Dürfte“ mit Infinitiv Perfekt drückt hier eine epistemische Einschätzung aus.",
+    "context": "„Der Tunnel dürfte den Transport erleichtert haben.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welche Überschrift wäre durch diesen Beitrag gedeckt?",
+    "options": [
+     "Keine Veränderung seit der Eröffnung nachweisbar.",
+     "Mehr Verkehr gemessen, Anteil des Tunnels an der Veränderung offen.",
+     "Preisschwankungen als alleinige Ursache des Anstiegs belegt."
+    ],
+    "answers": [
+     "Mehr Verkehr gemessen, Anteil des Tunnels an der Veränderung offen."
+    ],
+    "explanation": "Die Messung betrifft eine zeitliche Entwicklung. Für die Zuordnung zu einer Ursache fehlen weitere Informationen.",
+    "audio": "Die gemessene Verkehrsmenge stieg im betrachteten Zeitraum. Ob der Tunnel allein dafür verantwortlich war, lässt der Vergleich offen. Auch Preise und Nachfrage könnten sich geändert haben."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Inwiefern“.",
+    "answers": [
+     "Inwiefern die neue Strecke den Ausschlag gab, bleibt offen."
+    ],
+    "explanation": "„Inwiefern“ fragt nach Art oder Ausmaß eines Zusammenhangs."
+   },
+   {
+    "type": "edit",
+    "instruction": "Korrigiere nur die Stellung von „könnte“. Schreibe den ganzen Satz.",
+    "prompt": "Es ist davon auszugehen, dass die Strecke könnte den Verkehr entlasten.",
+    "answers": [
+     "Es ist davon auszugehen, dass die Strecke den Verkehr entlasten könnte."
+    ],
+    "explanation": "Im eingeleiteten Nebensatz folgt das finite Modalverb auf den Infinitiv."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort benennt eine aussagekräftige Vergleichsgrundlage?",
+    "options": [
+     "Ein Foto vom Eröffnungstag liefert schon eine vollständige Zeitreihe.",
+     "Wir müssten Schienen- und Straßenverkehr über mehrere Zeiträume vergleichen und weitere Einflussfaktoren berücksichtigen.",
+     "Die Länge des Tunnels allein gibt den verlagerten Verkehr genau an."
+    ],
+    "answers": [
+     "Wir müssten Schienen- und Straßenverkehr über mehrere Zeiträume vergleichen und weitere Einflussfaktoren berücksichtigen."
+    ],
+    "explanation": "Für eine Verlagerung zählt die Entwicklung der Verkehrsträger gegeneinander, unter Berücksichtigung weiterer Ursachen.",
+    "context": "Eine Zuhörerin fragt: „Welche Daten würden Ihre Aussage zur Verkehrsverlagerung stützen?“"
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "That remains to be seen. (Beginne mit „Das“ und verwende „abwarten“.)",
+    "answers": [
+     "Das bleibt abzuwarten.",
+     "Das gilt es abzuwarten."
+    ],
+    "explanation": "Die Infinitivkonstruktion markiert das Ergebnis als offen."
+   }
+  ],
+  "atelier": {
+   "prompt": "Verfasse eine 60–90 Wörter lange Meldung zur Eröffnung. Unterscheide zwischen dem neuen Bauwerk, seiner beabsichtigten Wirkung und den benötigten Daten für eine spätere Bewertung.",
+   "model": "Mit dem Gotthard-Basistunnel wurde 2016 eine neue Bahnverbindung eröffnet. Sie erweitert die Möglichkeiten des Transports auf der Schiene. Wie viel Verkehr dadurch tatsächlich von der Straße auf die Bahn wechselt, ist eine andere Frage. Dafür wäre zu untersuchen, wie sich beide Verkehrsträger entwickeln und welche Rolle Preise, Nachfrage oder weitere Maßnahmen spielen.",
+   "criteria": [
+    "Eine überprüfbare Tatsache ist von einer Zielsetzung getrennt.",
+    "Ein treffendes Modalverb oder ein entsprechender Ausdruck markiert den Grad der Gewissheit.",
+    "Mindestens eine geeignete Vergleichsgröße ist genannt."
+   ]
+  }
+ },
+ {
+  "id": "reichstag",
+  "title": "Ein Gebäude unter Stoff",
+  "level": "C1",
+  "topic": "Kunst",
+  "summary": "Christo und Jeanne-Claude verhüllten 1995 den Reichstag. Mit „indem“, „obwohl“ und bildhafter Sprache beschreibst du, was ein Eingriff am Blick verändert.",
+  "source": {
+   "label": "Deutscher Bundestag · Verhüllung des Reichstagsgebäudes",
+   "url": "https://www.bundestag.de/resource/blob/395884/1802ab26b7196a69f08700cd0402a8b2/Verhuellung-Reichstagsgebaeude.pdf"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche scheinbare Spannung erläutert der Satz?",
+    "options": [
+     "Weniger sichtbare Einzelheiten können die Gesamtform deutlicher hervortreten lassen.",
+     "Die Verhüllung machte jede Betrachtung des Gebäudes unmöglich.",
+     "Das Gebäude verlor zeitweilig seine tatsächlichen Umrisse."
+    ],
+    "answers": [
+     "Weniger sichtbare Einzelheiten können die Gesamtform deutlicher hervortreten lassen."
+    ],
+    "explanation": "„Gerade weil“ stellt den Entzug von Einzelheiten als Grund für eine veränderte Wahrnehmung dar.",
+    "context": "1995 verhüllten Christo und Jeanne-Claude das Berliner Reichstagsgebäude. In einem eigens verfassten Ausstellungstext heißt es: „Mancher sah die Umrisse des Gebäudes zum ersten Mal deutlich, gerade weil ihm die Fenster und Säulen entzogen waren.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Verhüllung lenkte den Blick auf die Form, ___ sie Details verschwinden ließ. (Konjunktion für das Mittel)",
+    "answers": [
+     "indem"
+    ],
+    "explanation": "„Indem“ beantwortet die Frage, durch welches Mittel die Wirkung zustande kam."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "In welcher Paraphrase ist „soll“ eindeutig als Zielsetzung verstanden?",
+    "options": [
+     "Die Form war nachweislich immer für alle gleich gut erkennbar.",
+     "Es heißt, der Stoff habe die Form tatsächlich hervorgehoben.",
+     "Mit dem Stoff wird beabsichtigt, die Form hervorzuheben."
+    ],
+    "answers": [
+     "Mit dem Stoff wird beabsichtigt, die Form hervorzuheben."
+    ],
+    "explanation": "„Sollen“ kann eine Absicht oder einen fremden Bericht kennzeichnen. Die Aufgabe verlangt die Absicht.",
+    "context": "„Der Stoff soll die Form sichtbar machen.“"
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Die Hülle verbarg Einzelheiten und schärfte zugleich den Blick für den Umriss.",
+    "answers": [
+     "Die Hülle verbarg Einzelheiten und schärfte zugleich den Blick für den Umriss."
+    ],
+    "explanation": "„Zugleich“ verbindet zwei Wirkungen desselben Eingriffs."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Nicht“.",
+    "answers": [
+     "Nicht obwohl, sondern weil Details fehlten, fiel die Form auf."
+    ],
+    "explanation": "Die Gegenüberstellung korrigiert das logische Verhältnis von Einräumung zu Begründung."
+   },
+   {
+    "type": "edit",
+    "instruction": "Formuliere den Vergleich ausdrücklich im Konjunktiv II. Schreibe den ganzen Satz.",
+    "prompt": "Die Besucherin beschrieb das Gebäude, als ob es schwebt.",
+    "answers": [
+     "Die Besucherin beschrieb das Gebäude, als ob es schwebte.",
+     "Die Besucherin beschrieb das Gebäude, als ob es schweben würde."
+    ],
+    "explanation": "Der Konjunktiv II markiert den Eindruck als irrealen Vergleich. „Schwebte“ ist bei diesem schwachen Verb formgleich mit dem Präteritum."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort lädt zu einer überprüfbaren Beobachtung ein?",
+    "options": [
+     "Welche Einzelheiten nehmen Sie durch die Hülle anders wahr, und welche Deutung ergibt sich für Sie daraus?",
+     "Da ein Stoff verwendet wurde, ist schon jede politische Deutung ausgeschlossen.",
+     "Dann müssen alle anderen Besucher genau dasselbe wahrnehmen wie Sie."
+    ],
+    "answers": [
+     "Welche Einzelheiten nehmen Sie durch die Hülle anders wahr, und welche Deutung ergibt sich für Sie daraus?"
+    ],
+    "explanation": "Die Frage bittet um sichtbare Anhaltspunkte und hält weitere Deutungen offen.",
+    "context": "Bei einer Führung erklärt ein Gast: „Im Stoff ist also die wahre Bedeutung des Gebäudes verborgen.“ Du möchtest eine offenere Lesart anbieten."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Was die Hülle dem Auge entzieht, lässt andere Züge des Gebäudes erst hervortreten.",
+    "audio": "Was die Hülle dem Auge entzieht, lässt andere Züge des Gebäudes erst hervortreten.",
+    "answers": [
+     "Was die Hülle dem Auge entzieht, lässt andere Züge des Gebäudes erst hervortreten."
+    ],
+    "explanation": "Betone „entzieht“ und „hervortreten“, um die gegenläufigen Wirkungen hörbar zu machen."
+   }
+  ],
+  "atelier": {
+   "prompt": "Verfasse einen kurzen Audioguide über das Verhältnis von Verbergen und Zeigen. Verwende „indem“ und ende mit einer Frage, die sich am Bild prüfen lässt.",
+   "model": "Der Stoff nimmt dem Blick die Fenster, indem er sie in eine durchgehende Fläche einbindet. Das Gebäude wird dadurch zugleich fremd und als Körper deutlicher. Wo erkennen Sie eine Kante am Faltenwurf, obwohl Sie den Stein darunter nicht sehen können?",
+   "criteria": [
+    "Ein sichtbares Merkmal stützt die Deutung.",
+    "„Indem“ führt ein Mittel oder Verfahren an.",
+    "Die Abschlussfrage lädt zu einer konkreten Beobachtung ein."
+   ]
+  }
+ },
+ {
+  "id": "heldenplatz",
+  "title": "Wer spricht auf der Bühne?",
+  "level": "C2",
+  "topic": "Theater",
+  "summary": "An Thomas Bernhards „Heldenplatz“ prüfst du die Grenzen zwischen Figurenrede, dramatischer Anordnung und öffentlicher Zuschreibung.",
+  "source": {
+   "label": "Burgtheater Wien · Aufführungsarchiv, Heldenplatz",
+   "url": "https://kulturerbe.burgtheater.at/event/65dd908b58000e2542ef894f"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Wiedergabe erhält die Spannung zwischen den Positionen?",
+    "options": [
+     "B akzeptiert As Unterscheidung und fragt darüber hinaus nach der dramaturgischen Gewichtung der Stimmen.",
+     "B hält jede Figurenäußerung für ein unmittelbares Bekenntnis des Autors.",
+     "A und B behaupten gleichermaßen, die Anordnung der Figuren sei für die Deutung unerheblich."
+    ],
+    "answers": [
+     "B akzeptiert As Unterscheidung und fragt darüber hinaus nach der dramaturgischen Gewichtung der Stimmen."
+    ],
+    "explanation": "„Auch“ verschiebt die Untersuchung von der einzelnen Äußerung zur Anordnung der Gegenstimmen. Die grundsätzliche Unterscheidung bleibt bestehen.",
+    "context": "Thomas Bernhards „Heldenplatz“ wurde 1988 am Wiener Burgtheater uraufgeführt. Zwei erfundene Kritikerinnen streiten über den Umgang mit provokanten Bühnenäußerungen. A: „Man darf die Äußerung einer Figur dem Autor nicht umstandslos zuschreiben.“ B: „Natürlich, aber auch die Verteilung des Widerspruchs ist eine Entscheidung des Stücks.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Der Einwand zielt weniger auf den Wortlaut ___ auf die Stellung der Äußerung im Stück.",
+    "answers": [
+     "als"
+    ],
+    "explanation": "„Weniger … als“ verlagert das Gewicht einer Aussage, ohne ihren ersten Gesichtspunkt völlig auszuschließen."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Folgerung wäre gegenüber dieser vorsichtigen These bereits eine Überinterpretation?",
+    "options": [
+     "Mit dem Ausbleiben offenen Widerspruchs ist die Zustimmung des Stücks bewiesen.",
+     "Die ausbleibende Gegenrede lässt sich als Merkmal der Szene beschreiben.",
+     "Es lohnt sich zu fragen, ob die Inszenierung anderen Formen der Distanzierung Raum gibt."
+    ],
+    "answers": [
+     "Mit dem Ausbleiben offenen Widerspruchs ist die Zustimmung des Stücks bewiesen."
+    ],
+    "explanation": "„Erklärungsbedürftig“ eröffnet eine Untersuchung und legt deren Ergebnis nicht fest.",
+    "context": "„Dass eine Figur unwidersprochen bleibt, ist erklärungsbedürftig.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Was müsste eine Verteidigung der Inszenierung vor allem entkräften?",
+    "options": [
+     "Die Behauptung, beide Figuren sprächen exakt gleich lange.",
+     "Den Vorwurf, die Gegenposition werde durch ihre Gestaltung entwertet.",
+     "Die Annahme, niemand äußere im Wortlaut einen Widerspruch."
+    ],
+    "answers": [
+     "Den Vorwurf, die Gegenposition werde durch ihre Gestaltung entwertet."
+    ],
+    "explanation": "Der Einwand richtet sich gegen die Wirksamkeit der vorhandenen Gegenrede, nicht gegen deren bloße Dauer oder Abwesenheit.",
+    "audio": "Die Kritik moniert nicht, der Figur sei zu viel Redezeit eingeräumt worden. Sie moniert, ihr Gegenüber sei dramaturgisch so schwach gezeichnet, dass dessen Einwände von vornherein ins Leere liefen."
+   },
+   {
+    "type": "edit",
+    "instruction": "Überführe die Aussage in indirekte Rede im Konjunktiv I. Beginne mit „Der Rezensent schreibt“.",
+    "prompt": "Der Rezensent schreibt: „Die Szene entzieht meiner Deutung die Grundlage.“",
+    "answers": [
+     "Der Rezensent schreibt, die Szene entziehe seiner Deutung die Grundlage.",
+     "Der Rezensent schreibt, dass die Szene seiner Deutung die Grundlage entziehe."
+    ],
+    "explanation": "Neben „entziehe“ wechselt der Possessivbegleiter zu „seiner“. Die Urheberschaft der Deutung bleibt dem Rezensenten zugeordnet."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „So“.",
+    "answers": [
+     "So berechtigt der Hinweis sein mag, er ersetzt die Analyse der Szene nicht."
+    ],
+    "explanation": "Die uneingeleitete konzessive Konstruktion „so … sein mag“ gesteht einen Punkt zu und begrenzt seine Tragweite."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort klärt deinen Analyseanspruch, ohne die mögliche Wirkung zu leugnen?",
+    "options": [
+     "Wenn Worte auf einer Bühne fallen, haben sie außerhalb des Theaters keine Wirkung.",
+     "Mich interessiert, wie der Abend diese Rede wirksam macht. Gerade dafür muss ich Wortlaut, Figur und szenische Rahmung auseinanderhalten.",
+     "Solange der Autor nicht auftritt, erübrigt sich jede Frage nach der Verantwortung der Inszenierung."
+    ],
+    "answers": [
+     "Mich interessiert, wie der Abend diese Rede wirksam macht. Gerade dafür muss ich Wortlaut, Figur und szenische Rahmung auseinanderhalten."
+    ],
+    "explanation": "Die Antwort nimmt die Wirkung ernst und erklärt, warum mehrere Ebenen untersucht werden müssen.",
+    "context": "In einer öffentlichen Diskussion wird dir vorgeworfen, die Rede einer Bühnenfigur zu verharmlosen, weil du nach ihrer Funktion fragst."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "eine Aussage zitieren",
+      "ihren Wortlaut wiedergeben"
+     ],
+     [
+      "eine Aussage zuschreiben",
+      "jemanden als ihren Urheber benennen"
+     ],
+     [
+      "sich eine Aussage zu eigen machen",
+      "sie als eigene Position übernehmen"
+     ]
+    ],
+    "answers": [
+     "eine Aussage zitieren",
+     "eine Aussage zuschreiben",
+     "sich eine Aussage zu eigen machen"
+    ],
+    "explanation": "Ein Zitat kann Gegenstand kritischer Darstellung sein. Wer sich eine Aussage zu eigen macht, bezieht selbst Stellung."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe eine Replik für ein Theatergespräch (90–130 Wörter). Räume ein, dass die Wirkung einer Bühnenrede Anlass zur Kritik geben kann. Entwickle dann zwei Kriterien, anhand deren sich Figurenstimme und Haltung einer Inszenierung unterscheiden lassen.",
+   "model": "Dass eine Rede im Publikum nachwirkt, ist ein gewichtiger Einwand gegen jede vorschnelle Berufung auf die Fiktion. Für das Urteil über die Inszenierung würde ich zunächst fragen, wer antworten kann und welches Gewicht diese Antwort erhält. Ebenso wichtig ist, was geschieht, während die Figur spricht: Ein Blick oder eine räumliche Anordnung kann den Worten eine Gegenperspektive geben, selbst wenn niemand widerspricht. Weder die Anzahl der Gegenreden noch eine einzelne Bühnenanweisung entscheidet die Frage für sich. Prüfen lässt sie sich erst an der konkreten Szene.",
+   "criteria": [
+    "Der stärkste Einwand wird fair wiedergegeben.",
+    "Mindestens zwei unterscheidbare Inszenierungsmittel werden entwickelt.",
+    "Die Replik enthält eine begründete Einschränkung des eigenen Urteils."
+   ]
+  }
+ },
+ {
+  "id": "jelinek",
+  "title": "Wenn die Redensart zurückredet",
+  "level": "C2",
+  "topic": "Literatur",
+  "summary": "Anlässlich von Elfriede Jelineks Nobelpreis 2004 untersuchst du, wie geläufige Wendungen zwischen fremder Stimme, Zitat und Ironie schwanken.",
+  "source": {
+   "label": "Nobel Prize · Elfriede Jelinek, Nobelvorlesung 2004",
+   "url": "https://www.nobelprize.org/prizes/literature/2004/jelinek/lecture/"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was ist im Text stärker abgesichert als jede der beiden Absichtszuschreibungen?",
+    "options": [
+     "Der Anspruch auf Offenheit gerät in Spannung zur unmittelbar beschriebenen Handlung.",
+     "Die Vorsitzende täuscht die Versammlung mit voller Kenntnis der Folgen.",
+     "Der Vorsitzenden ist die Bedeutung ihrer Worte grundsätzlich unbekannt."
+    ],
+    "answers": [
+     "Der Anspruch auf Offenheit gerät in Spannung zur unmittelbar beschriebenen Handlung."
+    ],
+    "explanation": "Die Gegenüberstellung ist im Wortlaut angelegt. Wissen und Absicht der Figur bleiben eine zusätzliche Deutung.",
+    "context": "Zu einem Seminar über Elfriede Jelinek hat eine Teilnehmerin eine eigene Miniatur verfasst: „Bei uns darf jede Stimme zu Wort kommen, versicherte die Vorsitzende und schloss die Rednerliste.“ Ein Leser hört darin eine absichtliche Lüge, eine andere Leserin einen eingeübten Satz, dessen Widerspruch der Sprecherin entgeht."
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Leserin hält der Deutung entgegen, sie setze als erwiesen ___, was der Text erst zur Frage mache. (Partikel von „voraussetzen“)",
+    "answers": [
+     "voraus"
+    ],
+    "explanation": "„Als erwiesen voraussetzen“ benennt eine stillschweigend angenommene Prämisse."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Funktion kann „schließlich“ in einer beschwichtigenden Replik übernehmen?",
+    "options": [
+     "Es datiert zwingend die Schließung auf das Ende des Tages.",
+     "Es präsentiert die frühere Offenheit als einen vermeintlich hinreichenden Rechtfertigungsgrund.",
+     "Es verwandelt eine Behauptung notwendig in ein wörtliches Zitat."
+    ],
+    "answers": [
+     "Es präsentiert die frühere Offenheit als einen vermeintlich hinreichenden Rechtfertigungsgrund."
+    ],
+    "explanation": "Als Modalpartikel kann „schließlich“ an angeblich gemeinsam verfügbare Gründe erinnern.",
+    "context": "„Die Rednerliste war schließlich offen gewesen.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Was leistet „wie es hieß“?",
+    "options": [
+     "Es weist die Aussage eindeutig der Vorsitzenden persönlich zu.",
+     "Es widerlegt bereits die Behauptung, alle seien gehört worden.",
+     "Es markiert die Aussage als umlaufende Behauptung, ohne eine bestimmte Quelle zu verbürgen."
+    ],
+    "answers": [
+     "Es markiert die Aussage als umlaufende Behauptung, ohne eine bestimmte Quelle zu verbürgen."
+    ],
+    "explanation": "Die Einfügung schafft Distanz zur Behauptung. Distanz ist noch keine Widerlegung.",
+    "audio": "In der ersten Fassung steht: „Alle kamen zu Wort.“ In der zweiten: „Alle kamen, wie es hieß, zu Wort.“ Nur in der zweiten kann die Erzählinstanz die Behauptung weiterreichen und zugleich ihre Herkunft offenlassen."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Gerade“.",
+    "answers": [
+     "Gerade die Vertrautheit der Formel macht ihren Widerspruch leicht überhörbar."
+    ],
+    "explanation": "Die Nominalgruppe „die Vertrautheit der Formel“ bezeichnet die Ursache der überhörten Spannung."
+   },
+   {
+    "type": "edit",
+    "instruction": "Bestreite nur die Zwangsläufigkeit durch Einfügen von „nicht“. Behalte die Wortstellung bei.",
+    "prompt": "Wer die Formel wiederholt, stimmt ihr zwangsläufig zu.",
+    "answers": [
+     "Wer die Formel wiederholt, stimmt ihr nicht zwangsläufig zu.",
+     "Wer die Formel wiederholt, stimmt ihr nicht notwendigerweise zu."
+    ],
+    "explanation": "Die Negation hat engen Bezug auf die Notwendigkeit. Zustimmung bleibt als Möglichkeit bestehen."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort macht die ironische Lesart am Text prüfbar?",
+    "options": [
+     "Die wörtliche Bedeutung bleibt verfügbar. Für die ironische Lesart spricht die unmittelbar folgende Schließung der Rednerliste.",
+     "Eine ironische Lesart braucht keine sprachlichen oder szenischen Anhaltspunkte.",
+     "Sobald Ironie möglich ist, entfällt jede wörtliche Bedeutung."
+    ],
+    "answers": [
+     "Die wörtliche Bedeutung bleibt verfügbar. Für die ironische Lesart spricht die unmittelbar folgende Schließung der Rednerliste."
+    ],
+    "explanation": "Die Replik benennt ein textliches Indiz und räumt zugleich eine alternative Lesart ein.",
+    "context": "Jemand sagt: „Sie lesen Ironie hinein. Der Satz lässt sich doch ganz wörtlich verstehen.“"
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "Wer fremde Worte aufgreift, kann sich ihrer bedienen, ohne sie sich zu eigen zu machen.",
+    "audio": "Wer fremde Worte aufgreift, kann sich ihrer bedienen, ohne sie sich zu eigen zu machen.",
+    "answers": [
+     "Wer fremde Worte aufgreift, kann sich ihrer bedienen, ohne sie sich zu eigen zu machen."
+    ],
+    "explanation": "Die Hervorhebung von „bedienen“ und „zu eigen“ hält Gebrauch und Zustimmung auseinander."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe für ein Feuilleton eine kurze eigene Szene um eine Floskel. Lass eine Handlung die Floskel unterlaufen. Erläutere danach in zwei Sätzen, welche Lesarten offenbleiben.",
+   "model": "„Meine Tür steht immer offen“, sagte der Direktor. Der Sekretär schrieb den Satz auf die neue Besuchsordnung und hängte sie vor die verschlossene Tür. Die Anordnung lädt zu einer ironischen Lesart ein, ohne schon zu beweisen, dass der Direktor bewusst täuscht. Ebenso denkbar ist, dass niemand im Büro die Spannung zwischen der geläufigen Formel und dem Verfahren noch wahrnimmt.",
+   "criteria": [
+    "Die Doppeldeutigkeit entsteht aus der Szene.",
+    "Wörtliche und ironische Lesart sind nachvollziehbar.",
+    "Eine Zuschreibung von Absicht wird als Deutung kenntlich gemacht."
+   ]
+  }
+ },
+ {
+  "id": "mueller",
+  "title": "Was zwischen zwei Wörtern liegt",
+  "level": "C2",
+  "topic": "Literatur",
+  "summary": "Mit Herta Müllers Wortcollagen als Ausgangspunkt untersuchst du Mehrdeutigkeit, Zeilenbruch und die Grenzen einer Paraphrase.",
+  "source": {
+   "label": "Stadt Münster · Literaturline, Herta Müller",
+   "url": "https://www.stadt-muenster.de/kulturamt/literaturline/herta-mueller"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was ginge in der Paraphrase „Der Blick ist ungewöhnlich“ am deutlichsten verloren?",
+    "options": [
+     "Der im Original eindeutig genannte Grund für die Abweichung.",
+     "Das Zusammenspiel zwischen idiomatischer Abweichung und vorübergehend wörtlich spürbarer Bewegung.",
+     "Die ausdrückliche Auskunft über die physikalische Geschwindigkeit des Blicks."
+    ],
+    "answers": [
+     "Das Zusammenspiel zwischen idiomatischer Abweichung und vorübergehend wörtlich spürbarer Bewegung."
+    ],
+    "explanation": "Die Paraphrase erfasst eine Lesart. Das zeitweise Wörtlichwerden des Verbs bei der Lektüre bildet sie nicht ab.",
+    "context": "Herta Müller arbeitet unter anderem mit ausgeschnittenen Wörtern. Für eine Werkstatt wird eine eigene Wortfolge gedruckt: „Der Blick / fällt / aus dem Rahmen.“ Wer „aus dem Rahmen fallen“ als feste Wendung liest, hört eine Abweichung von der Norm. Wer „fällt“ durch den Zeilenbruch einen Moment allein stehen lässt, kann die Bewegung fast körperlich empfinden."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Wodurch unterscheidet sich die zweite Formulierung?",
+    "options": [
+     "Sie schreibt die Pause als für jede Leserin zwingend vor.",
+     "Sie rechnet mit einer möglichen, vom Layout angeregten Leseweise.",
+     "Sie bestreitet, dass die Anordnung überhaupt Einfluss haben kann."
+    ],
+    "answers": [
+     "Sie rechnet mit einer möglichen, vom Layout angeregten Leseweise."
+    ],
+    "explanation": "„Nahelegen“ bezeichnet einen Anreiz zur Deutung, „erzwingen“ schließt Alternativen aus.",
+    "context": "„Der Zeilenbruch erzwingt eine Pause.“ – „Der Zeilenbruch legt eine Pause nahe.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die stark verkürzte Paraphrase wird dem Wechselspiel der Bedeutungen kaum ___. (fester Ausdruck)",
+    "answers": [
+     "gerecht"
+    ],
+    "explanation": "„Einer Sache gerecht werden“ bedeutet hier, ihr in ihrer Komplexität zu entsprechen."
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Gegen welche Gleichsetzung richtet sich der Vorbehalt?",
+    "options": [
+     "Gegen die Gleichsetzung verständlicher Wiedergabe mit gleichartiger Leseerfahrung.",
+     "Gegen die Annahme, eine Paraphrase könne leichter verständlich sein.",
+     "Gegen jede Möglichkeit, das Gelesene in eigenen Worten auszudrücken."
+    ],
+    "answers": [
+     "Gegen die Gleichsetzung verständlicher Wiedergabe mit gleichartiger Leseerfahrung."
+    ],
+    "explanation": "Der Beitrag gesteht der Paraphrase einen Zweck zu und unterscheidet davon die Form der Erfahrung.",
+    "audio": "Eine Paraphrase kann zeigen, was man an einem Text verstanden hat. Wenn sie leichter verständlich ist, folgt daraus allerdings noch nicht, dass sie dieselbe Erfahrung ermöglicht. Schon eine Pause kann in fortlaufender Prosa verschwinden."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Dass“.",
+    "answers": [
+     "Dass die Wörter verständlich bleiben, hebt ihre Fremdheit im neuen Zusammenhang nicht auf."
+    ],
+    "explanation": "Der vorangestellte „dass“-Satz fungiert als Subjekt. Das Prädikat „hebt … auf“ beurteilt die Folgerung."
+   },
+   {
+    "type": "edit",
+    "instruction": "Ersetze „nur eine“ durch „auch eine andere“. Schreibe den ganzen Satz.",
+    "prompt": "Die Zeile lässt nur eine Lesart zu.",
+    "answers": [
+     "Die Zeile lässt auch eine andere Lesart zu.",
+     "Die Zeile lässt auch eine zweite Lesart zu."
+    ],
+    "explanation": "„Auch“ hält die erste Deutung im Spiel und öffnet Raum für eine weitere."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Rückfrage bringt die formale Ebene präzise ins Gespräch?",
+    "options": [
+     "Wo lässt die Übersetzung die Bewegung des Verbs für einen Moment spürbar werden, bevor die feste Wendung erkennbar ist?",
+     "Welches Wörterbuch legt fest, wie die Leserinnen reagieren müssen?",
+     "Warum enthält eine Übersetzung überhaupt Wörter aus einer anderen Sprache?"
+    ],
+    "answers": [
+     "Wo lässt die Übersetzung die Bewegung des Verbs für einen Moment spürbar werden, bevor die feste Wendung erkennbar ist?"
+    ],
+    "explanation": "Die Frage verlangt einen konkret prüfbaren Gegenpart zur zeitlichen Entfaltung der Mehrdeutigkeit.",
+    "context": "Im Übersetzungsatelier heißt es: „Wir haben die Wendung erklärt. Damit ist das Gedicht vollständig übertragen.“"
+   },
+   {
+    "type": "dictation",
+    "instruction": "Hör zu und schreibe den ganzen Satz auf.",
+    "prompt": "Was hörst du?",
+    "audio": "Die Paraphrase erhellt den Sinn der Wendung und verdunkelt zugleich das Spiel mit ihrem Wortlaut.",
+    "answers": [
+     "Die Paraphrase erhellt den Sinn der Wendung und verdunkelt zugleich das Spiel mit ihrem Wortlaut."
+    ],
+    "explanation": "„Erhellt“ und „verdunkelt“ bilden einen metaphorischen Gegensatz auf der Ebene der Wirkung."
+   }
+  ],
+  "atelier": {
+   "prompt": "Setze einen eigenen kurzen Satz mit einer Redewendung auf drei Zeilen. Verfasse dann zwei Paraphrasen und begründe, welcher Bedeutungsüberschuss beim Umformulieren verloren geht.",
+   "model": "Die Nachricht / schlägt / Wellen. Eine Paraphrase wäre: Viele Menschen reagieren auf die Nachricht. Eine andere hieße: Etwas schlägt auf eine Oberfläche und setzt sie in Bewegung. Die erste erfasst die idiomatische Bedeutung, die zweite eine bildliche Vorstellung. Keine von beiden wiederholt den Augenblick nach „schlägt“, in dem die Konstruktion noch in eine andere Richtung weitergehen könnte.",
+   "criteria": [
+    "Die Wortfolge stammt von dir.",
+    "Die zwei Paraphrasen sind tatsächlich verschieden.",
+    "Die Begründung benennt eine konkrete Stelle, an der die Form die Lektüre lenkt."
+   ]
+  }
+ },
+ {
+  "id": "fernsehen",
+  "title": "Was eine Ausstrahlung veränderte",
+  "level": "C2",
+  "topic": "Mediengeschichte",
+  "summary": "An der Ausstrahlung der US-Serie „Holocaust“ in der Bundesrepublik 1979 übst du, zwischen öffentlicher Resonanz, individueller Erinnerung und Kausalbehauptung zu vermitteln.",
+  "source": {
+   "label": "Bundeszentrale für politische Bildung · Die Serie „Holocaust“",
+   "url": "https://www.bpb.de/themen/holocaust/517864/die-serie-holocaust/"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Überarbeitung erhält die Aussage der Zeugin und markiert die Reichweite der Quelle?",
+    "options": [
+     "Mit dieser Erinnerung ist belegt, dass sämtliche Familien dieselbe Schwelle zur gleichen Zeit überschritten.",
+     "Die Zeugin bestätigt, dass es vorher in der Bundesrepublik keine öffentliche Erinnerung gab.",
+     "Für diese Familie wurde die Ausstrahlung nach der Erinnerung der Zeugin zum Anlass eines zuvor so nicht geführten Gesprächs."
+    ],
+    "answers": [
+     "Für diese Familie wurde die Ausstrahlung nach der Erinnerung der Zeugin zum Anlass eines zuvor so nicht geführten Gesprächs."
+    ],
+    "explanation": "Der Wechsel von „bei uns“ zu einer Aussage über das ganze Land erweitert sowohl die Bezugsgruppe als auch den behaupteten historischen Anfang.",
+    "context": "Die US-amerikanische Fernsehserie „Holocaust“ wurde 1979 in der Bundesrepublik gezeigt. Eine erfundene Zeitzeugin erinnert sich: „Bei uns zu Hause fiel danach zum ersten Mal ein Name, den ich vorher nie gehört hatte.“ In einem Entwurf für eine Ausstellung wird daraus: „Erst die Serie brachte die Bundesrepublik dazu, über die Verfolgung der europäischen Juden zu sprechen.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Die Erinnerung gibt Aufschluss ___ ein einzelnes Gespräch, nicht über die Häufigkeit solcher Gespräche.",
+    "answers": [
+     "über"
+    ],
+    "explanation": "„Aufschluss über etwas geben“ bezeichnet hier den begrenzten Erkenntniswert der Quelle."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche alternative Überschrift geht über den Satz hinaus?",
+    "options": [
+     "Fernsehserie begründet die Debatte überhaupt erst.",
+     "Ausstrahlung als Impuls für eine schon bestehende Auseinandersetzung.",
+     "Bereits laufende Debatte gewinnt durch die Ausstrahlung an Dynamik."
+    ],
+    "answers": [
+     "Fernsehserie begründet die Debatte überhaupt erst."
+    ],
+    "explanation": "Eine bestehende Debatte zu verstärken unterscheidet sich von deren erstmaliger Begründung.",
+    "context": "„Die Sendung gab einer bereits geführten Debatte neuen Schub.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welches Forschungsziel tragen die Briefe demnach am unmittelbarsten?",
+    "options": [
+     "Die Bestimmung der Meinung derjenigen, die keinen Brief verfassten.",
+     "Die genaue Messung der Meinung sämtlicher Zuschauerinnen und Zuschauer.",
+     "Die Rekonstruktion der Argumentationsweisen unter den tatsächlich Schreibenden."
+    ],
+    "answers": [
+     "Die Rekonstruktion der Argumentationsweisen unter den tatsächlich Schreibenden."
+    ],
+    "explanation": "Die Briefe geben Zugang zu vorhandenen Äußerungen. Ihre Auswahl erlaubt allein keine repräsentative Hochrechnung.",
+    "audio": "Wenn viele Briefe an eine Redaktion überliefert sind, belegt das zunächst, dass sich viele Menschen äußerten. Ob die Schweigenden ebenso dachten wie die Schreibenden, steht auf einem anderen Blatt. Die Briefe bleiben dennoch Quellen für die Formen der damaligen Auseinandersetzung."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Die“.",
+    "answers": [
+     "Die Erinnerung bezeugt eine Erfahrung, ohne schon deren Verbreitung zu belegen."
+    ],
+    "explanation": "„Ohne … zu“ grenzt die erste Leistung der Quelle von einer weitergehenden Schlussfolgerung ab."
+   },
+   {
+    "type": "edit",
+    "instruction": "Ersetze nur „muss“ durch den Konjunktiv II von „können“. Schreibe den ganzen Satz.",
+    "prompt": "Die Serie muss den Anstoß zu dem Gespräch gegeben haben.",
+    "answers": [
+     "Die Serie könnte den Anstoß zu dem Gespräch gegeben haben."
+    ],
+    "explanation": "„Könnte … gegeben haben“ reduziert die behauptete Gewissheit auf eine begründbare Möglichkeit."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Antwort erklärt den Unterschied respektvoll?",
+    "options": [
+     "Gerade die Einzelheiten dieses Familiengesprächs erfahren wir aus ihrer Erinnerung. Wie verbreitet solche Erfahrungen waren, ist eine weitere, anders zu untersuchende Frage.",
+     "Erst wenn eine Erinnerung repräsentativ ist, verdient sie einen Platz in einer Ausstellung.",
+     "Persönliche Erinnerungen liefern grundsätzlich bessere Hochrechnungen als jede Befragung."
+    ],
+    "answers": [
+     "Gerade die Einzelheiten dieses Familiengesprächs erfahren wir aus ihrer Erinnerung. Wie verbreitet solche Erfahrungen waren, ist eine weitere, anders zu untersuchende Frage."
+    ],
+    "explanation": "Die Antwort benennt den eigenen Erkenntniswert des Einzelfalls und begründet den zusätzlichen Bedarf für Aussagen über Verbreitung.",
+    "context": "Eine Besucherin sorgt sich, durch deine methodische Einschränkung verliere die persönliche Erinnerung an Wert."
+   },
+   {
+    "type": "translation",
+    "instruction": "Übersetze ins Deutsche. Beachte den Hinweis in Klammern.",
+    "prompt": "That alone proves nothing. (Beginne mit „Das allein“ und verwende „beweisen“.)",
+    "answers": [
+     "Das allein beweist nichts.",
+     "Das allein beweist noch nichts.",
+     "Das alleine beweist nichts.",
+     "Das alleine beweist noch nichts."
+    ],
+    "explanation": "„Allein“ beschränkt die Aussage auf den Beweiswert eines isolierten Indizes."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe einen Ausstellungstext von 90–130 Wörtern. Stelle die erfundene Erinnerung aus der Aufgabe und den historischen Sendetermin nebeneinander. Erkläre an einer konkreten Zusatzquelle, wie du die Frage nach der Verbreitung untersuchen würdest.",
+   "model": "1979 wurde die amerikanische Serie „Holocaust“ in der Bundesrepublik ausgestrahlt. In unserer beispielhaften Erinnerung verbindet eine Zuschauerin damit den Beginn eines bestimmten Gesprächs in ihrer Familie. Diese Beobachtung betrifft zunächst die Art, wie sie sich an den Abend erinnert. Für die Reichweite ähnlicher Erfahrungen wäre etwa eine zeitgenössische Befragung aufschlussreich, sofern erkennbar ist, wen sie tatsächlich erfasste und wonach sie fragte. Zuschriften könnten wiederum zeigen, welche Worte manche Zuschauer für das Gesehene fanden; über diejenigen, die nicht schrieben, sagen sie weniger.",
+   "criteria": [
+    "Historisches Ereignis und fiktive Stimme haben klaren Status.",
+    "Die Zusatzquelle passt zur Forschungsfrage.",
+    "Eine Grenze auch dieser Zusatzquelle wird benannt."
+   ]
+  }
+ },
+ {
+  "id": "klagenfurt",
+  "title": "Einwände vor Publikum",
+  "level": "C2",
+  "topic": "Literaturkritik",
+  "summary": "Der Bachmannpreis in Klagenfurt bietet den Rahmen für eine Jurydebatte über Maßstäbe, Zugeständnisse und verdeckte Voraussetzungen eines Urteils.",
+  "source": {
+   "label": "ORF · Archiv des Bachmannpreises seit 1977",
+   "url": "https://bachmannpreis.orf.at/stories/archiv/"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Was stellt B ins Zentrum des Dissenses?",
+    "options": [
+     "Die faktische Frage, ob die Erzählerin die Stadt verlässt.",
+     "Die alleinige Berechtigung von B, über Literatur zu urteilen.",
+     "Den Maßstab, nach dem der fehlende Mittelpunkt als Mangel gelten soll."
+    ],
+    "answers": [
+     "Den Maßstab, nach dem der fehlende Mittelpunkt als Mangel gelten soll."
+    ],
+    "explanation": "„Sofern“ macht die Geltung des Einwands von einer Bewertungsvoraussetzung abhängig.",
+    "context": "Beim Klagenfurter Literaturwettbewerb werden gelesene Texte öffentlich diskutiert. Für eine Übung streiten zwei erfundene Jurymitglieder. A: „Der Text verliert seinen Mittelpunkt, sobald die Erzählerin die Stadt verlässt.“ B: „Das stimmt, sofern man von ihm überhaupt einen Mittelpunkt verlangt. Mich interessiert, was die verstreuten Stimmen leisten.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "___ man den Text an einer geschlossenen Handlung misst, ist der Einwand schlüssig. (Konjunktion mit der Bedeutung „unter der Bedingung, dass“)",
+    "answers": [
+     "Sofern",
+     "Wenn",
+     "Falls"
+    ],
+    "explanation": "Der Nebensatz begrenzt die Geltung der Bewertung auf einen bestimmten Maßstab."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Behauptung übernimmt die Sprecherin ausdrücklich nicht?",
+    "options": [
+     "Zwischen den beiden Wertungen müsse man unterscheiden.",
+     "Sprödigkeit reiche schon aus, um Beliebigkeit festzustellen.",
+     "Sprödigkeit lasse sich dem Text möglicherweise zuschreiben."
+    ],
+    "answers": [
+     "Sprödigkeit reiche schon aus, um Beliebigkeit festzustellen."
+    ],
+    "explanation": "„Deshalb noch lange nicht“ weist einen Schluss zurück, ohne den zugestandenen Ausgangspunkt zu verwerfen.",
+    "context": "„Der Text mag spröde sein; beliebig ist er deshalb noch lange nicht.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welche Überarbeitung setzt am genannten Mangel an?",
+    "options": [
+     "Die Stimmen bei gleicher Anzahl durch Rhythmus und Wortwahl deutlicher unterscheiden.",
+     "Allen Stimmen unabhängig von ihrer Eigenart denselben zusätzlichen Absatz geben.",
+     "Die Anzahl halbieren, aber jede verbleibende Stimme im selben Ton sprechen lassen."
+    ],
+    "answers": [
+     "Die Stimmen bei gleicher Anzahl durch Rhythmus und Wortwahl deutlicher unterscheiden."
+    ],
+    "explanation": "Der Maßstab betrifft sprachliche Unterscheidbarkeit und lässt die Zahl der Stimmen offen.",
+    "audio": "Mein Einwand lautet nicht, dass zu viele Stimmen vorkommen. Er lautet, dass ihre Unterschiede sprachlich kaum wahrnehmbar werden. Man könnte alle Stimmen behalten und den Einwand dennoch ausräumen."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „Wer“.",
+    "answers": [
+     "Wer das Urteil teilt, übernimmt damit nicht zwingend dessen Begründung."
+    ],
+    "explanation": "Zwischen übereinstimmendem Ergebnis und geteiltem Bewertungsmaßstab besteht kein notwendiger Zusammenhang."
+   },
+   {
+    "type": "edit",
+    "instruction": "Bestreite nur den behaupteten Widerspruch durch Einfügen von „nicht“. Schreibe beide Sätze.",
+    "prompt": "Der Text ist zugänglich. Das spricht gegen seine Komplexität.",
+    "answers": [
+     "Der Text ist zugänglich. Das spricht nicht gegen seine Komplexität."
+    ],
+    "explanation": "Die Einfügung verneint die behauptete Gegenanzeige, ohne aus Zugänglichkeit bereits Komplexität abzuleiten."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Frage macht den Streit produktiver?",
+    "options": [
+     "Meinen Sie mit „geschlossen“ eine abgeschlossene Handlung oder einen durchgehenden Ton, und an welcher Stelle wird der Unterschied für Ihr Urteil wichtig?",
+     "Können wir uns darauf einigen, dass „geschlossen“ immer nur eine Bedeutung hat?",
+     "Darf ich Ihr Urteil bereits als Konsens über die Gestaltung der Handlung festhalten?"
+    ],
+    "answers": [
+     "Meinen Sie mit „geschlossen“ eine abgeschlossene Handlung oder einen durchgehenden Ton, und an welcher Stelle wird der Unterschied für Ihr Urteil wichtig?"
+    ],
+    "explanation": "Die Nachfrage trennt zwei Kriterien und bindet ihre Bedeutung an überprüfbare Textstellen.",
+    "context": "Du leitest die Jurydebatte. Beide Seiten verwenden „geschlossen“, offenbar mit unterschiedlicher Bedeutung."
+   },
+   {
+    "type": "speak",
+    "instruction": "Sprich den Satz laut und achte auf die Satzgliederung.",
+    "prompt": "So einleuchtend mir Ihr Maßstab erscheint, so wenig überzeugt mich seine Anwendung auf diese Stelle.",
+    "audio": "So einleuchtend mir Ihr Maßstab erscheint, so wenig überzeugt mich seine Anwendung auf diese Stelle.",
+    "answers": [
+     "So einleuchtend mir Ihr Maßstab erscheint, so wenig überzeugt mich seine Anwendung auf diese Stelle."
+    ],
+    "explanation": "Die parallelen Glieder würdigen erst den Maßstab und beanstanden dann seine konkrete Anwendung."
+   }
+  ],
+  "atelier": {
+   "prompt": "Verfasse ein kurzes Juryvotum für einen erfundenen Text. Formuliere einen überprüfbaren Einwand, gestehe einer Gegenposition etwas zu und benenne eine Überarbeitung, die dein Urteil ändern könnte.",
+   "model": "Mein Einwand gilt dem Wechsel der Erzählstimme am Ende. Dass ein solcher Wechsel den Text aufbrechen kann, gestehe ich gern zu. Hier übernimmt die zweite Stimme jedoch Wortwahl und Rhythmus der ersten so vollständig, dass der Wechsel nur durch die Überschrift erkennbar wird. Würde die neue Stimme die vertraute Szene anders ordnen oder andere Einzelheiten wahrnehmen, könnte gerade dieser Bruch den Text tragen. Mein Urteil richtet sich also gegen die Ausführung an dieser Stelle und lässt die Entscheidung für zwei Stimmen ausdrücklich offen.",
+   "criteria": [
+    "Ein konkretes Textmerkmal stützt das Urteil.",
+    "Das Zugeständnis verändert die Argumentation erkennbar.",
+    "Die mögliche Überarbeitung trägt demselben Maßstab Rechnung."
+   ]
+  }
+ },
+ {
+  "id": "leipzig",
+  "title": "Was im Rückblick unvermeidlich scheint",
+  "level": "C2",
+  "topic": "Zeitgeschichte",
+  "summary": "Ein Rückblick auf Leipzig im Oktober 1989 schult die Unterscheidung zwischen zeitgenössischem Erwartungshorizont und nachträglicher Gewissheit.",
+  "source": {
+   "label": "Haus der Geschichte · LeMO, Jahreschronik 1989",
+   "url": "https://www.hdg.de/lemo/jahreschronik/1989"
+  },
+  "tasks": [
+   {
+    "type": "story",
+    "instruction": "Lies die Szene und wähle die treffendste Deutung.",
+    "prompt": "Welche Erwiderung beschreibt das methodische Problem am genauesten?",
+    "options": [
+     "Frühere Akteure müssen die spätere Entwicklung genauso eingeschätzt haben wie heutige Betrachter.",
+     "Sobald der Ausgang bekannt ist, verlieren rückblickende Darstellungen grundsätzlich jeden Erkenntniswert.",
+     "Späteres Wissen erklärt, weshalb wir das Ereignis auswählen, lässt aber nicht jede damalige Alternative schon damals ausgeschlossen sein."
+    ],
+    "answers": [
+     "Späteres Wissen erklärt, weshalb wir das Ereignis auswählen, lässt aber nicht jede damalige Alternative schon damals ausgeschlossen sein."
+    ],
+    "explanation": "Der Einwand betrifft die rückwirkende Zuschreibung von Gewissheit. Die spätere Kenntnis des Ergebnisses bleibt davon unberührt.",
+    "context": "Am 9. Oktober 1989 demonstrierten in Leipzig Zehntausende. Ein heutiger Ausstellungstext könnte schreiben: „Nun begann der unaufhaltsame Weg zur offenen Grenze.“ Eine Historikerin schlägt vor, neben diesen Rückblick einen damals offenen Ausgang zu stellen. Eine Besucherin wendet ein: „Aber wir wissen doch, was später geschehen ist.“"
+   },
+   {
+    "type": "cloze",
+    "instruction": "Ergänze die Lücke.",
+    "prompt": "Im Rückblick erscheint die Entscheidung folgerichtig, ___ sie den Beteiligten damals keineswegs selbstverständlich war. (Konjunktion des Gegensatzes)",
+    "answers": [
+     "während",
+     "wohingegen",
+     "obwohl",
+     "wenngleich"
+    ],
+    "explanation": "„Während“ und „wohingegen“ kontrastieren die Zeitperspektiven; ein konzessiver Anschluss kann den wahrgenommenen Widerspruch ebenfalls ausdrücken."
+   },
+   {
+    "type": "choice",
+    "instruction": "Achte auf die genaue Bedeutung.",
+    "prompt": "Welche Lesart von „sollten“ passt zu einer rückblickenden Erzählung?",
+    "options": [
+     "Die Autorin behauptet, der Wandel sei eine moralische Pflicht der Protestierenden gewesen.",
+     "Die Erzählinstanz greift auf eine später tatsächlich eintretende Entwicklung voraus.",
+     "Die Protestierenden erhielten den ausdrücklichen Auftrag, den Wandel zu erleben."
+    ],
+    "answers": [
+     "Die Erzählinstanz greift auf eine später tatsächlich eintretende Entwicklung voraus."
+    ],
+    "explanation": "Das sogenannte Schicksalsfutur mit „sollte“ kündigt aus früherer Perspektive ein späteres Ereignis an.",
+    "context": "„Die Protestierenden sollten wenige Wochen später einen tiefgreifenden Wandel erleben.“"
+   },
+   {
+    "type": "radio",
+    "instruction": "Hör dir den Beitrag an und wähle die passende Antwort.",
+    "prompt": "Welche zwei über die zeitliche Abfolge hinausgehenden Fragen hält die Sprecherin offen?",
+    "options": [
+     "Die nach der Datierung und die nach der Zahl der gezeigten Fotos.",
+     "Die nach der Bildreihenfolge und die nach der Verlässlichkeit jeder Zeitangabe.",
+     "Die nach dem ursächlichen Einfluss und die nach der Notwendigkeit des früheren Ereignisses."
+    ],
+    "answers": [
+     "Die nach dem ursächlichen Einfluss und die nach der Notwendigkeit des früheren Ereignisses."
+    ],
+    "explanation": "Eine Ursache kann beitragen, ohne notwendige Bedingung zu sein. Beide Aussagen verlangen zusätzliche Belege.",
+    "audio": "Die Chronologie legt drei Fotografien nebeneinander. Die Reihenfolge ist gesichert. Offen bleibt, ob das frühere Ereignis das spätere verursachte und ob es ohne dieses frühere Ereignis ausgeblieben wäre."
+   },
+   {
+    "type": "tiles",
+    "instruction": "Ordne die Bausteine zu einem Satz.",
+    "prompt": "Beginne mit „So“.",
+    "answers": [
+     "So deutlich die Abfolge heute hervortritt, so offen war damals der Ausgang."
+    ],
+    "explanation": "Die Parallelkonstruktion „so …, so …“ setzt zwei Perspektiven in ein kontrastierendes Verhältnis."
+   },
+   {
+    "type": "edit",
+    "instruction": "Formuliere den Satz mit „erscheint im Rückblick“ als perspektivische Aussage um. Behalte „der Erfolg“ und „unvermeidlich“ bei.",
+    "prompt": "Der Erfolg war unvermeidlich.",
+    "answers": [
+     "Der Erfolg erscheint im Rückblick unvermeidlich.",
+     "Im Rückblick erscheint der Erfolg unvermeidlich."
+    ],
+    "explanation": "„Erscheint im Rückblick“ macht die Perspektive der Darstellung sichtbar und schwächt den Anspruch auf historische Zwangsläufigkeit ab."
+   },
+   {
+    "type": "roleplay",
+    "instruction": "Übernimm die Rolle im Gespräch.",
+    "prompt": "Welche Ergänzung erfüllt diese Bedingung?",
+    "options": [
+     "Der spätere Verlauf war an diesem Abend noch nicht bekannt. Wie einzelne Beteiligte ihn einschätzten, muss an ihren jeweiligen Zeugnissen untersucht werden.",
+     "Niemand, der damals dabei war, konnte sich irgendeine Veränderung vorstellen.",
+     "Alle Teilnehmenden wussten schon beim Aufbruch genau, wie die folgenden Wochen verlaufen würden."
+    ],
+    "answers": [
+     "Der spätere Verlauf war an diesem Abend noch nicht bekannt. Wie einzelne Beteiligte ihn einschätzten, muss an ihren jeweiligen Zeugnissen untersucht werden."
+    ],
+    "explanation": "Die Formulierung grenzt verfügbares Wissen ein und vermeidet pauschale Behauptungen über individuelle Erwartungen.",
+    "context": "Eine Ausstellung kann nur eine kurze Ergänzung aufnehmen. Sie soll den Blick der Demonstrierenden ernst nehmen, ohne ihnen erfundene Gedanken in den Mund zu legen."
+   },
+   {
+    "type": "match",
+    "instruction": "Ordne die Ausdrücke ihren Bedeutungen zu.",
+    "prompt": "Welche Ausdrücke gehören zusammen?",
+    "pairs": [
+     [
+      "die Rückschau",
+      "die Deutung vom späteren Zeitpunkt aus"
+     ],
+     [
+      "der Erwartungshorizont",
+      "die aus früherer Sicht denkbaren Entwicklungen"
+     ],
+     [
+      "die Zwangsläufigkeit",
+      "das behauptete Fehlen eines anderen möglichen Verlaufs"
+     ]
+    ],
+    "answers": [
+     "die Rückschau",
+     "der Erwartungshorizont",
+     "die Zwangsläufigkeit"
+    ],
+    "explanation": "Ein begrenzter zeitgenössischer Erwartungshorizont ist etwas anderes als Zwangsläufigkeit des späteren Ergebnisses."
+   }
+  ],
+  "atelier": {
+   "prompt": "Schreibe zwei Beschriftungen zu einem gedachten Ausstellungsfoto aus Leipzig. Die erste soll die spätere Bedeutung erklären. Die zweite soll benennen, was man aus dem Foto über die damaligen Erwartungen erschließen kann und was offenbleibt.",
+   "model": "Rückblick: Die Leipziger Demonstration vom 9. Oktober 1989 erhält in der Geschichte des Herbstes besonderes Gewicht. Wir betrachten sie heute im Wissen um spätere Ereignisse. Quellenblick: Ein Foto der Versammelten kann etwas über ihre sichtbare Präsenz verraten. Ob einzelne Menschen zu jener Stunde mit einer baldigen Grenzöffnung rechneten, ist ihren Gesichtern allein nicht zuverlässig abzulesen. Dafür wären zeitnahe Äußerungen der Betroffenen aufschlussreicher.",
+   "criteria": [
+    "Der Wechsel der Zeitperspektive ist erkennbar.",
+    "Die Darstellung vermeidet historische Unvermeidlichkeit.",
+    "Eine weitere Quellenart wird mit einer konkreten Frage verbunden."
+   ]
+  }
+ }
+]

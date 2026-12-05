@@ -30,6 +30,21 @@ export function stopSpeech(){
   player?.pause?.();player?.removeAttribute?.('src');
  }
 }
+// Short groups keep the replay paced even on voices that ignore rate.
+function slowGroups(text){
+ const words=text.trim().split(/\s+/);
+ const groups=[];
+ let group=[];
+ for(const word of words){
+  group.push(word);
+  if(group.length===(words.length<=3?1:2)||/[,;:.!?–—][“”»«)]*$/.test(word)){
+   groups.push(group.join(' '));
+   group=[];
+  }
+ }
+ if(group.length)groups.push(group.join(' '));
+ return groups;
+}
 export function speak(text,slow=false,done=()=>{}){
  if(!('speechSynthesis' in window)){announce('Auf diesem Gerät ist keine Sprachausgabe verfügbar.');done();return false}
  if(session?.recorder?.state==='recording'){message('Beende zuerst die Aufnahme mit Stopp.');return true}
@@ -38,14 +53,12 @@ export function speak(text,slow=false,done=()=>{}){
  const voices=speechSynthesis.getVoices();
  const voice=voices.find(v=>v.lang.toLowerCase()==='de-de')||voices.find(v=>v.lang.toLowerCase().startsWith('de'));
  const preferred=Number(get('rate',.95))||.95;
- // Pauses at phrase boundaries also distinguish slow playback on voices
- // that apply only a small change in response to a requested rate.
- const phrases=slow?(text.match(/[^,;:.!?–—]+[,;:.!?–—]*|[,;:.!?–—]+/g)||[text]):[text];
+ const phrases=slow?slowGroups(text):[text];
  function play(index){
   const u=new SpeechSynthesisUtterance(phrases[index].trim());
   u.lang='de-DE';
   if(voice)u.voice=voice;
-  u.rate=slow?preferred*.7:preferred;
+  u.rate=slow?preferred*.5:preferred;
   u.onstart=()=>document.querySelector('.portrait')?.classList.add('talking');
   function finish(){
    utterance=null;
@@ -55,7 +68,7 @@ export function speak(text,slow=false,done=()=>{}){
   u.onend=()=>{
    if(utterance!==u)return;
    if(index+1===phrases.length)finish();
-   else pauseTimer=setTimeout(()=>play(index+1),350);
+   else pauseTimer=setTimeout(()=>play(index+1),450);
   };
   u.onerror=()=>{if(utterance===u)finish()};
   utterance=u;
